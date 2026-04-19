@@ -1,0 +1,6 @@
+objectives.Objective_TavernThyme_Tutorial_1.title = Build A Tavern
+objectives.Objective_TavernThyme_Tutorial_1.taskSet.0.task.0 = Use a prefab or build your own tavern. Return to the merchant whenever you are ready.
+objectives.Objective_TavernThyme_Tutorial_2.title = Set up your tavern.
+objectives.Objective_TavernThyme_Tutorial_2.taskSet.0.task.0 = Place a Thyme Stool.
+objectives.Objective_TavernThyme_Tutorial_2.taskSet.0.task.1 = Place a Thyme Table.
+objectives.Objective_TavernThyme_Tutorial_2.taskSet.1.task.0 = Return to the merchant.

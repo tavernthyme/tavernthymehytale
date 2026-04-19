@@ -1,0 +1,34 @@
+{
+  "Title": "Tymothy Thyrelius",
+  "Pages": [
+    {
+      "Content": [
+        "Label { Text: %tavern.tutorial1.page0.content0; Style: (Wrap: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavern.tutorial1.page0.content1; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavern.tutorial1.page0.content2; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }"
+      ],
+      "Elements": [
+        {
+          "DisplayNameKey": "[ Accept quest. ]",
+          "Interactions": [
+            {
+              "Type": "StartObjective",
+              "Id": "Objective_TavernThyme_Tutorial_2"
+            }
+          ],
+          "ElementPath": "Pages/DialogChoiceButton.ui"
+        },
+        {
+          "DisplayNameKey": "[ Leave. ]",
+          "Interactions": [
+            {
+              "Type": "Close"
+            }
+          ],
+          "ElementPath": "Pages/DialogChoiceButton.ui"
+        }
+      ]
+    }
+  ]
+}
+

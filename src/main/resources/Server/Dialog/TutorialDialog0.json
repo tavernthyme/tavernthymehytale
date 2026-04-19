@@ -1,0 +1,71 @@
+{
+  "Title": "Tymothy Thyrelius",
+  "Pages": [
+    {
+      "Content": [
+        "Label { Text: %tavern.tutorial0.page0.content0; Style: (Wrap: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavern.tutorial0.page0.content1; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavern.tutorial0.page0.content2; Style: (Wrap: true); Padding: (Bottom: 20); }"
+      ],
+      "Elements": [
+        {
+          "DisplayNameKey": "[ Sounds good! Where do we start? ]",
+          "Interactions": [
+            {
+              "Type": "GoToPage",
+              "Index": 1
+            }
+          ],
+          "ElementPath": "Pages/DialogChoiceButton.ui"
+        },
+        {
+          "DisplayNameKey": "[ Maybe some other time. ]",
+          "Interactions": [
+            {
+              "Type": "GoToPage",
+              "Index": 2
+            }
+          ],
+          "ElementPath": "Pages/DialogChoiceButton.ui"
+        }
+      ]
+    },
+    {
+      "Content": [
+        "Label { Text: %tavern.tutorial0.page1.content0; Style: (Wrap: true); Padding: (Bottom: 20); }"
+      ],
+      "Elements": [
+        {
+          "DisplayNameKey": "[ Accept quest. ]",
+          "Interactions": [
+            {
+              "Type": "StartObjective",
+              "Id": "Objective_TavernThyme_Tutorial_1"
+            }
+          ],
+          "ElementPath": "Pages/DialogChoiceButton.ui"
+        }
+      ]
+    },
+    {
+      "Content": [
+        "Label { Text: %tavern.tutorial0.page2.content0; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavern.tutorial0.page2.content1; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavern.tutorial0.page2.content2; Style: (Wrap: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavern.tutorial0.page2.content3; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }"
+      ],
+      "Elements": [
+        {
+          "DisplayNameKey": "[ Leave. ]",
+          "Interactions": [
+            {
+              "Type": "Close"
+            }
+          ],
+          "ElementPath": "Pages/DialogChoiceButton.ui"
+        }
+      ]
+    }
+  ]
+}
+

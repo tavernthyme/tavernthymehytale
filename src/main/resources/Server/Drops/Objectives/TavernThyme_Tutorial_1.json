@@ -1,0 +1,19 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Thyme_Stool"
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Thyme_Table"
+        }
+      }
+    ]
+  }
+}

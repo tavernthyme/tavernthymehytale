@@ -1,0 +1,15 @@
+{
+  "QualityValue": 10,
+  "ItemTooltipTexture": "UI/ItemQualities/Tooltips/ItemTooltipLegendary.png",
+  "ItemTooltipArrowTexture": "UI/ItemQualities/Tooltips/ItemTooltipLegendaryArrow.png",
+  "SlotTexture": "UI/ItemQualities/Slots/SlotLegendary.png",
+  "BlockSlotTexture": "UI/ItemQualities/Slots/SlotLegendary.png",
+  "SpecialSlotTexture": "UI/ItemQualities/Slots/SlotLegendary.png",
+  "TextColor": "#13bd75",
+  "LocalizationKey": "Tavern Thyme",
+  "VisibleQualityLabel": true,
+  "RenderSpecialSlot": true,
+  "ItemEntityConfig": {
+    "ParticleSystemId": "Drop_Legendary"
+  }
+}

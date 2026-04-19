@@ -1,0 +1,26 @@
+$Sounds = "../Sounds.ui";
+
+@LabelStyle = (
+  Hovered: (
+    Background: #000000(0.2),
+    LabelStyle: (RenderBold: true),
+  ),
+  Sounds: (
+    ...$Sounds.@ButtonsLight
+  )
+);
+
+@SelectedLabelStyle = (
+  Default: (
+    LabelStyle: (RenderBold: true)
+  ),
+  Hovered: (
+    LabelStyle: (RenderBold: true),
+    Background: #000000(0.2)
+  )
+);
+
+TextButton #Button {
+  Padding: (Full: 6);
+  Style: @LabelStyle;
+}

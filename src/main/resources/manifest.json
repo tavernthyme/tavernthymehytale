@@ -1,0 +1,20 @@
+{
+    "Group": "HytaleModding",
+    "Name": "TavernThymeUI",
+    "Version": "0.0.10",
+    "Description": "Description of your plugin",
+    "Authors": [
+        {
+            "Name": "Ramsel Kim Gonzalez",
+            "Email": "your.email@example.com",
+            "Url": "https://your-website.com"
+        }
+    ],
+    "Website": "https://your-plugin-website.com",
+    "DisabledByDefault": false,
+    "IncludesAssetPack": true,
+    "Dependencies": {},
+    "OptionalDependencies": {},
+    "ServerVersion": "2026.03.26-89796e57b",
+    "Main": "dev.hytalemodding.TavernThymePlugin"
+}

@@ -1,0 +1,82 @@
+{
+  "TranslationProperties": {
+    "Name": "tavernthyme.items.thyme_wine_barrel.name",
+    "Description": "tavernthyme.items.thyme_wine_barrel.desc"
+  },
+  "PlayerAnimationsId": "Block",
+  "Set": "Furniture_Tavern_Thyme",
+  "Icon": "Icons/ItemsGenerated/Thyme_Wine_Barrel.png",
+  "BlockType": {
+    "BlockParticleSetId": "Wood",
+    "CustomModel": "Blocks/TavernItems/Beverage_Barrel_Model.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/TavernItems/Thyme_Wine_Barrel_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "DrawType": "Model",
+    "Flags": {
+      "IsUsable": true
+    },
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods"
+      }
+    },
+    "HitboxType": "Chest_Small",
+    "Material": "Solid",
+    "Opacity": "Transparent",
+    "ParticleColor": "#543022",
+    "RandomRotation": "None",
+    "Support": {
+      "Up": [
+        {
+          "FaceType": "Branch"
+        }
+      ],
+      "Down": [
+        {
+          "FaceType": "Full"
+        },
+        {
+          "FaceType": "Barrel"
+        }
+      ]
+    },
+    "BlockSoundSetId": "Wood",
+    "VariantRotation": "All",
+    "InteractionHitboxType": "Chest_Small",
+    "InteractionHint": "tavernthyme.interaction.barrel.use"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Fuel"
+    },
+    {
+      "Id": "Charcoal"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Furniture",
+      ""
+    ],
+    "ThymeBarrels": []
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  },
+  "Quality": "Thyme",
+  "MaxStack": 5
+}

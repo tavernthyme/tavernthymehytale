@@ -1,0 +1,80 @@
+{
+  "Parent": "PatronModelAsset_TavernThyme",
+  "EyeHeight": 1.5,
+  "DefaultAttachments": [
+    {
+      "Model": "Characters/Body_Attachments/Faces/Player_Face_Detached.blockymodel",
+      "Texture": "Characters/Body_Attachments/Faces/Faces_Detached_Textures/Face_Sunken.png",
+      "GradientSet": "Skin",
+      "GradientId": "48"
+    },
+    {
+      "Model": "Cosmetics/Head/Elf_Ear.blockymodel",
+      "Texture": "Cosmetics/Head/Elf_Ear_Greyscale.png",
+      "GradientSet": "Skin",
+      "GradientId": "48"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Mouths/Mouth1.blockymodel",
+      "Texture": "Characters/Body_Attachments/Mouths/Mouth1_Textures/Vampire.png",
+      "GradientSet": "Skin",
+      "GradientId": "48"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+      "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Cat_Eye.png",
+      "GradientSet": "Eyes_Gradient",
+      "GradientId": "RedDark"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Eyebrows/Eyebrows_Medium.blockymodel",
+      "Texture": "Characters/Body_Attachments/Eyebrows/Angry_Greyscale.png",
+      "GradientSet": "Hair",
+      "GradientId": "PitchBlack"
+    },
+    {
+      "Model": "Characters/Haircuts/EmoWavy.blockymodel",
+      "Texture": "Characters/Haircuts/EmoWavy_Greyscale.png",
+      "GradientSet": "Hair",
+      "GradientId": "PitchBlack"
+    },
+    {
+      "Model": "Cosmetics/Undertops/LongSleeveShirt.blockymodel",
+      "Texture": "Cosmetics/Undertops/LongSleeveShirt_Textures/Viking_Greyscale.png",
+      "GradientSet": "Fantasy_Cotton_Dark",
+      "GradientId": "Red"
+    },
+    {
+      "Model": "Cosmetics/Overtops/Overtops_Rolled_Sleeve.blockymodel",
+      "Texture": "Cosmetics/Overtops/Overtops_Rolled_Sleeves_Textures/Messy_Shirt_Greyscale.png",
+      "GradientSet": "Colored_Cotton",
+      "GradientId": "Black"
+    },
+    {
+      "Model": "Cosmetics/Shoes/BootsBasic.blockymodel",
+      "Texture": "Cosmetics/Shoes/BootsBasic_Textures/Black.png",
+      "GradientSet": "Colored_Cotton",
+      "GradientId": "Yellow"
+    },
+    {
+      "Model": "Cosmetics/Pants/Pants_Slim.blockymodel",
+      "Texture": "Cosmetics/Pants/Pants_Slim_Textures/Trousers_Greyscale.png",
+      "GradientSet": "Colored_Cotton",
+      "GradientId": "Black"
+    },
+    {
+      "Model": "Cosmetics/Capes/Cape_Void_Hero_NoNeck.blockymodel",
+      "Texture": "Cosmetics/Capes/Void_Hero_Cape.png",
+      "GradientSet": "Fantasy_Cotton_Dark",
+      "GradientId": "Red"
+    },
+    {
+      "Model": "Cosmetics/Gloves/BasicGloves.blockymodel",
+      "Texture": "Cosmetics/Gloves/BasicGloves_Greyscale.png",
+      "GradientSet": "Fantasy_Cotton_Dark",
+      "GradientId": "Red"
+    }
+  ],
+  "GradientSet": "Skin",
+  "GradientId": "48"
+}

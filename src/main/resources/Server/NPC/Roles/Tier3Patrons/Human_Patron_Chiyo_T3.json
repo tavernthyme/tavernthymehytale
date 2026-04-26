@@ -1,0 +1,14 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Tavern_Thyme_Patron",
+  "Modify": {
+    "Appearance": "Chiyo_Patron",
+    "DropList": "Drop_Patron_High",
+    "patienceTimeRange": [ 30, 45 ],
+    "WalkSpeed": 1.4,
+    "AttractiveItemSetParticles": "Want_Food_MeatSkewer",
+    "AttractiveItemSet": [ "TT_Food_Meat_Skewer" ],
+    "desiredSeatingBlocks": "Tavern_Thyme_Seats_T3"
+  },
+  "Parameters": { }
+}

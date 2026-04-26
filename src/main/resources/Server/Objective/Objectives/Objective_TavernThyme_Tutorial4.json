@@ -1,0 +1,55 @@
+{
+  "TaskSets": [
+    {
+      "Tasks": [
+        {
+          "Type": "PlaceBlock",
+          "BlockTagOrItemId": {
+            "ItemId": "Tavern_Thyme_Sign_Tier1"
+          },
+          "Count": 1
+        },
+        {
+          "Type": "UseBlock",
+          "BlockTagOrItemId": {
+            "ItemId": "Tavern_Thyme_Sign_Tier1"
+          }
+        }
+      ]
+    },
+    {
+      "Tasks": [
+        {
+          "Type": "Gather",
+          "Count": 25,
+          "BlockTagOrItemId": {
+            "ItemId": "Thyme_Coins"
+          }
+        }
+      ]
+    },
+    {
+      "Tasks": [
+        {
+          "Type": "UseEntity",
+          "TaskId": "Merchant_Interact",
+          "Count": 1
+        }
+      ]
+    }
+  ],
+  "Completions": [
+    {
+      "Type": "GiveItems",
+      "DropList": "Drop_TavernThyme_Tutorial5"
+    },
+    {
+      "Type": "PlaySound",
+      "SoundId": "SFX_Sleep_Notification"
+    },
+    {
+      "Type": "ShowDialog",
+      "DialogId": "TutorialDialog4"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "TranslationProperties": {
+    "Name": "tavernthyme.items.infopage.name",
+    "Description": "tavernthyme.items.infopage.desc"
+  },
+  "Icon": "Icons/ItemsGenerated/Recipe_Page.png",
+  "Categories": [
+    "Items.Recipes"
+  ],
+  "PlayerAnimationsId": "Item",
+  "Model": "Items/Consumables/Recipes/Recipe.blockymodel",
+  "Texture": "Items/Consumables/Recipes/Recipe_Texture.png",
+  "IconProperties": {
+    "Scale": 0.76,
+    "Rotation": [
+      135,
+      135,
+      0
+    ],
+    "Translation": [
+      -1,
+      5
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Recipe"
+    ]
+  },
+  "HudUI": [
+    {
+      "Type": "Hud",
+      "Path": "Hud/HelperHUDPopup.ui"
+    }
+  ],
+  "MaxStack": 1,
+  "Quality": "Thyme"
+}

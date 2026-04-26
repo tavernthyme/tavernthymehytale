@@ -1,0 +1,2 @@
+en-GB = en-US
+en-CA = en-US

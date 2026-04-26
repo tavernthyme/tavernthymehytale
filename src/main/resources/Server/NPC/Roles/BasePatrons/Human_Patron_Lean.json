@@ -1,0 +1,10 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Tavern_Thyme_Patron",
+  "Modify": {
+    "Appearance": "Lean_Patron",
+    "AttractiveItemSetParticles": "Want_Food_Beer",
+    "AttractiveItemSet": [ "*Deco_Tavern_Thyme_Tankard_State_Filled_Beer" ]
+  },
+  "Parameters": { }
+}

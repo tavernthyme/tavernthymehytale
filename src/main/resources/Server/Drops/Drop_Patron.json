@@ -1,0 +1,10 @@
+{
+  "Container": {
+    "Type": "Single",
+    "Item": {
+      "ItemId": "Thyme_Coins",
+      "QuantityMin": 5,
+      "QuantityMax": 7
+    }
+  }
+}

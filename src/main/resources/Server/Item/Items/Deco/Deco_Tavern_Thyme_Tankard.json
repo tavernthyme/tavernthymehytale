@@ -1,0 +1,469 @@
+{
+  "TranslationProperties": {
+    "Name": "tavernthyme.items.thyme_tankard.name",
+    "Description": "tavernthyme.items.thyme_tankard.desc"
+  },
+  "Icon": "Icons/ItemsGenerated/Deco_Tavern_Thyme_Tankard.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "Interactions": {
+    "Primary": "Block_Primary",
+    "Secondary": "Block_Secondary",
+    "Use": {
+      "Interactions": [
+        {
+          "Type": "BlockCondition",
+          "Matchers": [
+            {
+              "Block": {
+                "Tag": "ThymeBarrels"
+              }
+            }
+          ],
+          "Next": "Thyme_Condition_Fill_Mug",
+          "Failed": "UseEntity"
+        }
+      ]
+    }
+  },
+  "Consumable": true,
+  "Utility": {
+    "Compatible": true
+  },
+  "State": {
+    "Filled_Water": {
+      "Variant": true,
+      "TranslationProperties": {
+        "Name": "tavernthyme.items.thyme_tankard_water.name",
+        "Description": "tavernthyme.items.thyme_tankard_water.desc"
+      },
+      "Recipe": null,
+      "Consumable": true,
+      "MaxDurability": 1,
+      "DurabilityLossOnDeath": false,
+      "MaxStack": 1,
+      "BlockType": {
+        "CustomModelTexture": [
+          {
+            "Texture": "Blocks/Miscellaneous/Thyme_Tankard_Water_Texture.png",
+            "Weight": 1
+          }
+        ],
+        "DrawType": "Model",
+        "Opacity": "Transparent",
+        "CustomModel": "Blocks/Miscellaneous/Thyme_Tankard_Model.blockymodel",
+        "CustomModelScale": 1.2,
+        "HitboxType": "Food_Medium",
+        "Flags": {
+          "IsStackable": false
+        },
+        "RandomRotation": "YawStep1",
+        "BlockSoundSetId": "Wood",
+        "Gathering": {
+          "Harvest": {},
+          "Soft": {
+            "IsWeaponBreakable": false
+          }
+        }
+      },
+      "Scale": 1.4,
+      "IconProperties": {
+        "Scale": 1.3,
+        "Rotation": [
+          22.5,
+          24.0,
+          22.5
+        ],
+        "Translation": [
+          0.305,
+          -6.895
+        ]
+      },
+      "Icon": "Icons/ItemsGenerated/Deco_Tavern_Thyme_Tankard_Water.png",
+      "Interactions": {
+        "Secondary": "Root_Secondary_Consume_Drink"
+      },
+      "InteractionVars": {
+        "Effect": {
+          "Interactions": [
+            {
+              "Type": "ApplyEffect",
+              "EffectId": "Food_Health_Restore_Small"
+            }
+          ]
+        },
+        "ConsumeSFX": {
+          "Interactions": [
+            {
+              "Parent": "Consume_SFX",
+              "Effects": {
+                "LocalSoundEventId": "SFX_Health_Potion_Low_Drink"
+              }
+            }
+          ]
+        },
+        "ConsumedSFX": {
+          "Interactions": [
+            {
+              "Parent": "Consume_SFX",
+              "Effects": {
+                "LocalSoundEventId": "SFX_WATER_MoveOut"
+              }
+            }
+          ]
+        },
+        "DurabilityModify": {
+          "Interactions": [
+            {
+              "Type": "ModifyInventory",
+              "AdjustHeldItemDurability": -1,
+              "BrokenItem": "Deco_Tavern_Thyme_Tankard"
+            }
+          ]
+        }
+      },
+      "Quality": "Thyme",
+      "Tags": {
+        "WaterFilledTankard": []
+      }
+    },
+    "Filled_Juice": {
+      "Variant": true,
+      "TranslationProperties": {
+        "Name": "tavernthyme.items.thyme_tankard_juice.name",
+        "Description": "tavernthyme.items.thyme_tankard_juice.desc"
+      },
+      "Recipe": null,
+      "Consumable": true,
+      "MaxDurability": 1,
+      "DurabilityLossOnDeath": false,
+      "MaxStack": 1,
+      "BlockType": {
+        "CustomModelTexture": [
+          {
+            "Texture": "Blocks/Miscellaneous/Thyme_Tankard_Juice_Texture.png",
+            "Weight": 1
+          }
+        ],
+        "DrawType": "Model",
+        "Opacity": "Transparent",
+        "CustomModel": "Blocks/Miscellaneous/Thyme_Tankard_Model.blockymodel",
+        "CustomModelScale": 1.2,
+        "HitboxType": "Food_Medium",
+        "Flags": {
+          "IsStackable": false
+        },
+        "RandomRotation": "YawStep1",
+        "BlockSoundSetId": "Wood",
+        "Gathering": {
+          "Harvest": {},
+          "Soft": {
+            "IsWeaponBreakable": false
+          }
+        }
+      },
+      "Scale": 1.4,
+      "IconProperties": {
+        "Scale": 1.3,
+        "Rotation": [
+          22.5,
+          24.0,
+          22.5
+        ],
+        "Translation": [
+          0.305,
+          -6.895
+        ]
+      },
+      "Icon": "Icons/ItemsGenerated/Deco_Tavern_Thyme_Tankard_Juice.png",
+      "Interactions": {
+        "Secondary": "Root_Secondary_Consume_Drink"
+      },
+      "InteractionVars": {
+        "Effect": {
+          "Interactions": [
+            {
+              "Type": "ApplyEffect",
+              "EffectId": "Food_Health_Restore_Small"
+            }
+          ]
+        },
+        "ConsumeSFX": {
+          "Interactions": [
+            {
+              "Parent": "Consume_SFX",
+              "Effects": {
+                "LocalSoundEventId": "SFX_Health_Potion_Low_Drink"
+              }
+            }
+          ]
+        },
+        "ConsumedSFX": {
+          "Interactions": [
+            {
+              "Parent": "Consume_SFX",
+              "Effects": {
+                "LocalSoundEventId": "SFX_WATER_MoveOut"
+              }
+            }
+          ]
+        },
+        "DurabilityModify": {
+          "Interactions": [
+            {
+              "Type": "ModifyInventory",
+              "AdjustHeldItemDurability": -1,
+              "BrokenItem": "Deco_Tavern_Thyme_Tankard"
+            }
+          ]
+        }
+      },
+      "Quality": "Thyme"
+    },
+    "Filled_Beer": {
+      "Variant": true,
+      "TranslationProperties": {
+        "Name": "tavernthyme.items.thyme_tankard_beer.name",
+        "Description": "tavernthyme.items.thyme_tankard_beer.desc"
+      },
+      "Recipe": null,
+      "Consumable": true,
+      "MaxDurability": 1,
+      "DurabilityLossOnDeath": false,
+      "MaxStack": 1,
+      "BlockType": {
+        "CustomModelTexture": [
+          {
+            "Texture": "Blocks/Miscellaneous/Thyme_Tankard_Beer_Texture.png",
+            "Weight": 1
+          }
+        ],
+        "DrawType": "Model",
+        "Opacity": "Transparent",
+        "CustomModel": "Blocks/Miscellaneous/Thyme_Tankard_Model.blockymodel",
+        "CustomModelScale": 1.2,
+        "HitboxType": "Food_Medium",
+        "Flags": {
+          "IsStackable": false
+        },
+        "RandomRotation": "YawStep1",
+        "BlockSoundSetId": "Wood",
+        "Gathering": {
+          "Harvest": {},
+          "Soft": {
+            "IsWeaponBreakable": false
+          }
+        }
+      },
+      "Scale": 1.4,
+      "IconProperties": {
+        "Scale": 1.3,
+        "Rotation": [
+          22.5,
+          24.0,
+          22.5
+        ],
+        "Translation": [
+          0.305,
+          -6.895
+        ]
+      },
+      "Icon": "Icons/ItemsGenerated/Deco_Tavern_Thyme_Tankard_Beer.png",
+      "Interactions": {
+        "Secondary": "Root_Secondary_Consume_Drink"
+      },
+      "InteractionVars": {
+        "Effect": {
+          "Interactions": [
+            {
+              "Type": "ApplyEffect",
+              "EffectId": "Stun"
+            }
+          ]
+        },
+        "ConsumeSFX": {
+          "Interactions": [
+            {
+              "Parent": "Consume_SFX",
+              "Effects": {
+                "LocalSoundEventId": "SFX_Health_Potion_Low_Drink"
+              }
+            }
+          ]
+        },
+        "ConsumedSFX": {
+          "Interactions": [
+            {
+              "Parent": "Consume_SFX",
+              "Effects": {
+                "LocalSoundEventId": "SFX_WATER_MoveOut"
+              }
+            }
+          ]
+        },
+        "DurabilityModify": {
+          "Interactions": [
+            {
+              "Type": "ModifyInventory",
+              "AdjustHeldItemDurability": -1,
+              "BrokenItem": "Deco_Tavern_Thyme_Tankard"
+            }
+          ]
+        }
+      },
+      "Quality": "Thyme"
+    },
+    "Filled_Wine": {
+      "Variant": true,
+      "TranslationProperties": {
+        "Name": "tavernthyme.items.thyme_tankard_wine.name",
+        "Description": "tavernthyme.items.thyme_tankard_wine.desc"
+      },
+      "Recipe": null,
+      "Consumable": true,
+      "MaxDurability": 1,
+      "DurabilityLossOnDeath": false,
+      "MaxStack": 1,
+      "BlockType": {
+        "CustomModelTexture": [
+          {
+            "Texture": "Blocks/Miscellaneous/Thyme_Tankard_Wine_Texture.png",
+            "Weight": 1
+          }
+        ],
+        "DrawType": "Model",
+        "Opacity": "Transparent",
+        "CustomModel": "Blocks/Miscellaneous/Thyme_Tankard_Model.blockymodel",
+        "CustomModelScale": 1.2,
+        "HitboxType": "Food_Medium",
+        "Flags": {
+          "IsStackable": false
+        },
+        "RandomRotation": "YawStep1",
+        "BlockSoundSetId": "Wood",
+        "Gathering": {
+          "Harvest": {},
+          "Soft": {
+            "IsWeaponBreakable": false
+          }
+        }
+      },
+      "Scale": 1.4,
+      "IconProperties": {
+        "Scale": 1.3,
+        "Rotation": [
+          22.5,
+          24.0,
+          22.5
+        ],
+        "Translation": [
+          0.305,
+          -6.895
+        ]
+      },
+      "Icon": "Icons/ItemsGenerated/Deco_Tavern_Thyme_Tankard_Wine.png",
+      "Interactions": {
+        "Secondary": "Root_Secondary_Consume_Drink"
+      },
+      "InteractionVars": {
+        "Effect": {
+          "Interactions": [
+            {
+              "Type": "ApplyEffect",
+              "EffectId": "Stun"
+            }
+          ]
+        },
+        "ConsumeSFX": {
+          "Interactions": [
+            {
+              "Parent": "Consume_SFX",
+              "Effects": {
+                "LocalSoundEventId": "SFX_Health_Potion_Low_Drink"
+              }
+            }
+          ]
+        },
+        "ConsumedSFX": {
+          "Interactions": [
+            {
+              "Parent": "Consume_SFX",
+              "Effects": {
+                "LocalSoundEventId": "SFX_WATER_MoveOut"
+              }
+            }
+          ]
+        },
+        "DurabilityModify": {
+          "Interactions": [
+            {
+              "Type": "ModifyInventory",
+              "AdjustHeldItemDurability": -1,
+              "BrokenItem": "Deco_Tavern_Thyme_Tankard"
+            }
+          ]
+        }
+      },
+      "Quality": "Thyme"
+    }
+  },
+  "BlockType": {
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Miscellaneous/Thyme_Tankard_Model.blockymodel",
+    "CustomModelScale": 1.2,
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Miscellaneous/Thyme_Tankard_Empy_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Food_Medium",
+    "Flags": {
+      "IsStackable": false
+    },
+    "RandomRotation": "YawStep1",
+    "Gathering": {
+      "Harvest": {},
+      "Soft": {
+        "IsWeaponBreakable": false
+      }
+    },
+    "BlockParticleSetId": "Wood",
+    "BlockSoundSetId": "Wood"
+  },
+  "PlayerAnimationsId": {
+    "Parent": "Item",
+    "Animations": {
+      "Consume": {
+        "FirstPerson": "Characters/Animations/Items/Main_Handed/Item/Attacks/Drink/Drink_FPS.blockyanim",
+        "ThirdPerson": "Characters/Animations/Items/Main_Handed/Item/Attacks/Drink/Drink.blockyanim",
+        "Speed": 1,
+        "Looping": true
+      }
+    }
+  },
+  "IconProperties": {
+    "Scale": 1.3,
+    "Rotation": [
+      20,
+      302,
+      340
+    ],
+    "Translation": [
+      2,
+      -6
+    ]
+  },
+  "Scale": 1.4,
+  "Tags": {
+    "Type": [
+      "Deco"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "Quality": "Thyme",
+  "Set": "Items_Tavern_Thyme",
+  "MaxStack": 10
+}

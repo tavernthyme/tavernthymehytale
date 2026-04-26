@@ -1,0 +1,98 @@
+{
+  "Parent": "PatronModelAsset_TavernThyme",
+  "EyeHeight": 1.5,
+  "DefaultAttachments": [
+    {
+      "Model": "Characters/Body_Attachments/Faces/Player_Face_Detached.blockymodel",
+      "GradientSet": "Skin",
+      "GradientId": "04",
+      "Texture": "Characters/Body_Attachments/Faces/Faces_Detached_Textures/Almond_Eyes_Face.png"
+    },
+    {
+      "Model": "Cosmetics/Head/Ribbon.blockymodel",
+      "GradientSet": "Fantasy_Cotton_Dark",
+      "GradientId": "Blue",
+      "Texture": "Cosmetics/Head/Ribbon_Textures/Ribbon_Greyscale.png"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Ears/Elf_Ear_Small.blockymodel",
+      "Texture": "Characters/Body_Attachments/Ears/Elf_Ear_Small_Texture.png",
+      "GradientSet": "Skin",
+      "GradientId": "04"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Mouths/Mouth1.blockymodel",
+      "Texture": "Characters/Body_Attachments/Mouths/Mouth1_Textures/Makeup_Greyscale.png",
+      "GradientSet": "Skin",
+      "GradientId": "04"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Eyes/Eyes.blockymodel",
+      "Texture": "Characters/Body_Attachments/Eyes/Eyes_Textures/Goat_Greyscale.png",
+      "GradientSet": "Eyes_Gradient",
+      "GradientId": "Black"
+    },
+    {
+      "Model": "Characters/Haircuts/Witch.blockymodel",
+      "Texture": "Characters/Haircuts/Witch_Greyscale.png",
+      "GradientId": "BrownDarker",
+      "GradientSet": "Hair"
+    },
+    {
+      "Model": "Cosmetics/Undertops/BasicUndertop.blockymodel",
+      "Texture": "Cosmetics/Undertops/Top_Textures/Amazon.png",
+      "GradientSet": "Colored_Cotton",
+      "GradientId": "Yellow"
+    },
+    {
+      "Model": "Cosmetics/Overtops/FancyMiniJacket.blockymodel",
+      "Texture": "Cosmetics/Overtops/FancyMiniJacket_Textures/PopstarJacket_Textures.png",
+      "GradientSet": "Fantasy_Cotton_Dark",
+      "GradientId": "Blue"
+    },
+    {
+      "Model": "Cosmetics/Pants/HighSkirt.blockymodel",
+      "Texture": "Cosmetics/Pants/HighSkirt_Textures/PopstarSkirt_Texture.png",
+      "GradientId": "Blue",
+      "GradientSet": "Fantasy_Cotton_Dark"
+    },
+    {
+      "Model": "Cosmetics/Shoes/HeeledShoes.blockymodel",
+      "Texture": "Cosmetics/Shoes/HeeledShoes_Textures/PopstarShoes_Texture.png",
+      "GradientId": "Blue",
+      "GradientSet": "Fantasy_Cotton_Dark"
+    },
+    {
+      "Model": "Characters/Body_Attachments/Eyebrows/Eyebrows_Medium.blockymodel",
+      "Texture": "Characters/Body_Attachments/Eyebrows/Plucked_Greyscale.png",
+      "GradientId": "BrownDarker",
+      "GradientSet": "Hair"
+    },
+    {
+      "Model": "Cosmetics/Face_Accessories/Glasses.blockymodel",
+      "Texture": "Cosmetics/Face_Accessories/Glasses_Textures/Round_Glasses_Greyscale.png",
+      "GradientSet": "Colored_Cotton",
+      "GradientId": "Orange"
+    },
+    {
+      "Model": "Cosmetics/Overpants/Long_Socks.blockymodel",
+      "Texture": "Cosmetics/Overpants/Long_Socks_Textures/BasicWrap_Greyscale.png",
+      "GradientSet": "Colored_Cotton",
+      "GradientId": "Orange"
+    },
+    {
+      "Model": "Cosmetics/Gloves/LongGloves.blockymodel",
+      "Texture": "Cosmetics/Gloves/LongGloves_Textures/PopstarGloves_Texture.png",
+      "GradientSet": "Fantasy_Cotton_Dark",
+      "GradientId": "Blue"
+    },
+    {
+      "Model": "Cosmetics/Capes/Cape_Cursebreaker_Gold_NoShoulderPads.blockymodel",
+      "Texture": "Cosmetics/Capes/Cape_Cursebreaker_Gold_Texture.png",
+      "GradientSet": "Flashy_Synthetic",
+      "GradientId": "White"
+    }
+  ],
+  "GradientSet": "Skin",
+  "GradientId": "04"
+}

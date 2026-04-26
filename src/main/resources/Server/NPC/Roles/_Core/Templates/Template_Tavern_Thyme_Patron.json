@@ -1,0 +1,692 @@
+{
+  "Type": "Abstract",
+  "KnockbackScale": 0.5,
+  "Parameters": {
+    "Appearance": {
+      "Value": "Human_Patron",
+      "Description": "Model to be used"
+    },
+    "WalkSpeed": {
+      "Value": 2.7,
+      "Description": "How fast this critter moves"
+    },
+    "MaxHealth": {
+      "Value": 10000,
+      "Description": "Max health for the NPC"
+    },
+    "NameTranslationKey": {
+      "Value": "tavernthyme.npcRoles.patron.name",
+      "Description": "Translation key for NPC name display"
+    },
+    "AttractiveItemSet": {
+      "Description": "Parameter AttractiveItemSet",
+      "TypeHint": "String",
+      "Value": [ "Want_Food_Water" ]
+    },
+    "AttractiveItemSetParticles": {
+      "Description": "Parameter AttractiveItemSetParticles",
+      "TypeHint": "String",
+      "Value": "*Deco_Tavern_Thyme_Tankard_State_Filled_Water"
+    },
+    "SitAnim": {
+      "Description": "Parameter SitAnim",
+      "TypeHint": "String",
+      "Value": "Sit"
+    },
+    "SitAndEatAnim": {
+      "Description": "Parameter SitAndEatAnim",
+      "TypeHint": "String",
+      "Value": "Eat"
+    },
+    "DropList": {
+      "Description": "Parameter DropList",
+      "TypeHint": "String",
+      "Value": "Drop_Patron_Low"
+    },
+    "patienceTimeRange": {
+      "Description": "Parameter minPatienceTIme",
+      "TypeHint": "Double",
+      "Value": [ 60, 75 ]
+    },
+    "desiredSeatingBlocks": {
+      "Description": "Parameter desiredSeatingBlocks",
+      "TypeHint": "String",
+      "Value": "Tavern_Thyme_Seats_T1"
+    },
+    "SitAndWaveAnim": {
+      "Description": "Parameter SitAndWaveAnim",
+      "TypeHint": "String",
+      "Value": "SitAndWave"
+    },
+    "angerSFX": {
+      "Description": "Parameter angerSFX",
+      "TypeHint": "String",
+      "Value": "SFX_Rat_Death"
+    },
+    "orderSFX": {
+      "Description": "Parameter orderSFX",
+      "TypeHint": "String",
+      "Value": "SFX_Trork_Exertion"
+    }
+  },
+  "IsMemory": { "Compute": "false" },
+  "Appearance": { "Compute": "Appearance" },
+  "StartState": "Idle",
+  "MotionControllerList": [
+    {
+      "Type": "Walk",
+      "MaxWalkSpeed": { "Compute": "WalkSpeed" },
+      "Gravity": 10,
+      "MaxFallSpeed": 8,
+      "Acceleration": 10
+    }
+  ],
+  "MaxHealth": { "Compute": "MaxHealth" },
+  "Instructions": [
+    {
+      "Sensor": {
+        "Type": "Damage"
+      },
+      "Actions": [
+        {
+          "Type": "PlaySound",
+          "SoundEventId": { "Compute": "angerSFX" }
+        },
+        {
+          "Type": "SpawnParticles",
+          "ParticleSystem": "Alerted",
+          "TargetNodeName": "Head"
+        },
+        {
+          "Type": "State",
+          "State": "LeaveTavern"
+        }
+      ]
+    },
+    {
+      "$Comment": "Find a seat!",
+      "Sensor": {
+        "Type": "State",
+        "State": "Idle"
+      },
+      "Instructions": [
+        {
+          "$Comment": "Sit down and transition states",
+          "Sensor": {
+            "Type": "Block",
+            "Blocks": { "Compute": "desiredSeatingBlocks" },
+            "Range": 1.8,
+            "Reserve": true
+          },
+          "BodyMotion": {
+            "Type": "Teleport",
+            "Orientation": "TowardsTarget",
+            "MaxYOffset": 2
+          },
+          "HeadMotion": {
+            "Type": "Observe",
+            "AngleRange": [ -20, 20 ],
+            "PickRandomAngle": true
+          },
+          "Actions": [
+            {
+              "Type": "PlayAnimation",
+              "Slot": "Status",
+              "Animation": { "Compute": "SitAnim" }
+            },
+            {
+              "Type": "TimerStart",
+              "Name": "FoodTimer",
+              "RestartValueRange": { "Compute": "patienceTimeRange" },
+              "StartValueRange": { "Compute": "patienceTimeRange" }
+            },
+            {
+              "Type": "TimerStart",
+              "Name": "waveCooldown",
+              "RestartValueRange": [ 12, 15 ],
+              "StartValueRange": [ 12, 15 ],
+              "Once": true
+            },
+            {
+              "Type": "PlaySound",
+              "SoundEventId": { "Compute": "orderSFX" }
+            },
+            {
+              "Type": "SpawnParticles",
+              "ParticleSystem": { "Compute": "AttractiveItemSetParticles" },
+              "TargetNodeName": "Head"
+            },
+            {
+              "Type": "State",
+              "State": "Seated.NotFacingTable"
+            }
+          ]
+        },
+        {
+          "$Comment": "Walk to the seat",
+          "Continue": true,
+          "Sensor": {
+            "Type": "Block",
+            "Blocks": { "Compute": "desiredSeatingBlocks" },
+            "Range": 40,
+            "Reserve": true,
+            "MaxHeight": 20
+          },
+          "BodyMotion": {
+            "Type": "Seek",
+            "AdjustRangeByHitboxSize": true,
+            "BlendHeading": 1,
+            "Falloff": 2,
+            "PathSmoothing": 15,
+            "SlowDownDistance": 2,
+            "StopDistance": 1
+          },
+          "HeadMotion": {
+            "Type": "Observe",
+            "AngleRange": [ 0, 0 ]
+          },
+          "Actions": [
+            {
+              "Type": "PlayAnimation",
+              "Slot": "Status",
+              "Animation": "Walk"
+            },
+            {
+              "Type": "State",
+              "State": ".SeatFound"
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "Not",
+            "Sensor": {
+              "Type": "State",
+              "State": ".SeatFound"
+            }
+          },
+          "BodyMotion": {
+            "Type": "WanderInCircle",
+            "MaxWalkTime": 3,
+            "MinWalkTime": 1,
+            "Radius": 3
+          },
+          "HeadMotion": {
+            "Type": "Observe",
+            "AngleRange": [ -25, 25 ],
+            "PickRandomAngle": true,
+            "PauseTimeRange": [ 1, 2 ],
+            "RelativeTurnSpeed": 0.7
+          },
+          "Actions": [
+            {
+              "Type": "Timeout",
+              "Delay": [ 20, 20 ],
+              "Action": {
+                "Type": "State",
+                "State": "LeaveTavern"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Sensor": {
+        "Type": "State",
+        "State": "Seated"
+      },
+      "Instructions": [
+        {
+          "Sensor": {
+            "Type": "Timer",
+            "Name": "FoodTimer",
+            "TimeRemainingRange": [ 14, 15 ]
+          },
+          "Actions": [
+            {
+              "Type": "SpawnParticles",
+              "ParticleSystem": "Question_Subtle",
+              "TargetNodeName": "Head",
+              "Once": true
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "Timer",
+            "Name": "FoodTimer",
+            "TimeRemainingRange": [ 5, 5.2 ]
+          },
+          "Actions": [
+            {
+              "Type": "SpawnParticles",
+              "ParticleSystem": "Question",
+              "Once": true,
+              "TargetNodeName": "Head"
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "Timer",
+            "Name": "FoodTimer",
+            "TimeRemainingRange": [ 0, 0 ]
+          },
+          "Actions": [
+            {
+              "Type": "PlaySound",
+              "SoundEventId": { "Compute": "angerSFX" }
+            },
+            {
+              "Type": "SpawnParticles",
+              "ParticleSystem": "Angry",
+              "TargetNodeName": "Head"
+            },
+            {
+              "Type": "State",
+              "State": "LeaveTavern"
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "Timer",
+            "Name": "waveCooldown",
+            "TimeRemainingRange": [ 0, 1 ]
+          },
+          "ActionsBlocking": true,
+          "Actions": [
+            {
+              "Type": "SpawnParticles",
+              "ParticleSystem": { "Compute": "AttractiveItemSetParticles" },
+              "TargetNodeName": "Head"
+            },
+            {
+              "Type": "PlaySound",
+              "SoundEventId": { "Compute": "orderSFX" }
+            },
+            {
+              "Type": "PlayAnimation",
+              "Slot": "Action",
+              "Animation": { "Compute": "SitAndWaveAnim" }
+            },
+            {
+              "Type": "Timeout",
+              "Delay": [ 2.75, 2.75 ]
+            },
+            {
+              "Type": "PlayAnimation",
+              "Slot": "Action",
+              "Animation": { "Compute": "SitAnim" }
+            },
+            {
+              "Type": "TimerRestart",
+              "Name": "waveCooldown"
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "Player",
+            "Range": 2
+          },
+          "BodyMotion": {
+            "Type": "MatchLook"
+          },
+          "HeadMotion": {
+            "Type": "Watch",
+            "RelativeTurnSpeed": 0.7
+          },
+          "Actions": [
+            {
+              "Type": "State",
+              "State": ".NotFacingTable"
+            }
+          ]
+        },
+        {
+          "Continue": true,
+          "Sensor": {
+            "Type": "And",
+            "Sensors": [
+              {
+                "Type": "State",
+                "State": ".NotFacingTable"
+              },
+              {
+                "Type": "Block",
+                "Blocks": "Tavern_Thyme_Tables",
+                "Range": 1
+              }
+            ]
+          },
+          "BodyMotion": {
+            "Type": "MatchLook"
+          },
+          "HeadMotion": {
+            "Type": "Aim",
+            "RelativeTurnSpeed": 1.5,
+            "Spread": 0.8
+          },
+          "Actions": [
+            {
+              "Type": "Timeout",
+              "Delay": [ 0.4, 0.8 ],
+              "Action": {
+                "Type": "State",
+                "State": "Seated"
+              }
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "Not",
+            "Sensor": {
+              "Type": "State",
+              "State": ".NotFacingTable"
+            }
+          },
+          "BodyMotion": {
+            "Type": "Nothing"
+          },
+          "HeadMotion": {
+            "Type": "Observe",
+            "AngleRange": [ -30, 30 ]
+          }
+        }
+      ]
+    },
+    {
+      "Sensor": {
+        "Type": "And",
+        "Sensors": [
+          {
+            "Type": "State",
+            "State": "Eatting"
+          },
+          {
+            "Type": "Block",
+            "Blocks": "Tavern_Thyme_Tables",
+            "Range": 2
+          }
+        ]
+      },
+      "BodyMotion": {
+        "Type": "MatchLook"
+      },
+      "HeadMotion": {
+        "Type": "Aim"
+      },
+      "Actions": [
+        {
+          "Type": "PlayAnimation",
+          "Slot": "Action",
+          "Animation": { "Compute": "SitAndEatAnim" }
+        },
+        {
+          "Type": "PlaySound",
+          "SoundEventId": "SFX_Consume_Bread",
+          "Once": true
+        },
+        {
+          "Type": "Sequence",
+          "Actions": [
+            {
+              "Type": "Timeout",
+              "Delay": [ 10, 10 ],
+              "Action": {
+                "Type": "State",
+                "State": "Checkout"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Sensor": {
+        "Type": "State",
+        "State": "Checkout"
+      },
+      "HeadMotion": {
+        "Type": "Observe",
+        "AngleRange": [ 0, 0 ]
+      },
+      "Actions": [
+        {
+          "Type": "PlaySound",
+          "SoundEventId": "SFX_Coins_Land"
+        },
+        {
+          "Type": "DropItem",
+          "Delay": [ 1, 1 ],
+          "Distance": [ 1, 1 ],
+          "DropList": { "Compute": "DropList" },
+          "DropSector": [ -180, 180 ],
+          "ThrowSpeed": 10.5
+        },
+        {
+          "Type": "State",
+          "State": "LeaveTavern"
+        }
+      ]
+    },
+    {
+      "Instructions": [
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "Idle"
+          },
+          "HeadMotion": {
+            "Type": "Observe",
+            "AngleRange": [ -28, 35 ],
+            "PickRandomAngle": true,
+            "RelativeTurnSpeed": 0.7
+          },
+          "Actions": [
+            {
+              "Type": "PlayAnimation",
+              "Slot": "Status"
+            }
+          ]
+        },
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "Seated"
+          },
+          "BodyMotion": {
+            "Type": "Nothing"
+          },
+          "HeadMotion": {
+            "Type": "Observe",
+            "AngleRange": [ -20, 20 ],
+            "PickRandomAngle": true
+          }
+        },
+        {
+          "Sensor": {
+            "Type": "State",
+            "State": "LeaveTavern"
+          },
+          "BodyMotion": {
+            "Type": "Leave",
+            "Distance": 40
+          },
+          "HeadMotion": {
+            "Type": "Observe",
+            "AngleRange": [ 0, 0 ]
+          },
+          "Actions": [
+            {
+              "Type": "PlayAnimation",
+              "Slot": "Status",
+              "Animation": "Walk"
+            },
+            {
+              "Type": "PlayAnimation",
+              "Slot": "Action",
+              "Animation": "Walk"
+            },
+            {
+              "Type": "ResetBlockSensors"
+            },
+            {
+              "Type": "Sequence",
+              "Actions": [
+                {
+                  "Type": "Timeout",
+                  "Delay": [ 18, 18 ],
+                  "Action": {
+                    "Type": "SpawnParticles",
+                    "ParticleSystem": "Teleport",
+                    "IsDetachedFromModel": false
+                  }
+                },
+                {
+                  "Type": "Timeout",
+                  "Delay": [ 19, 19 ],
+                  "Action": {
+                    "Type": "PlaySound",
+                    "SoundEventId": "SFX_Portal_Neutral_Open"
+                  }
+                },
+                {
+                  "Type": "Timeout",
+                  "Delay": [ 19.25, 19.25 ],
+                  "Action": {
+                    "Type": "Despawn"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "NameTranslationKey": { "Compute": "NameTranslationKey" },
+  "InteractionInstruction": {
+    "Sensor": {
+      "Type": "State",
+      "State": "Seated"
+    },
+    "Instructions": [
+      {
+        "Continue": true,
+        "Actions": [
+          {
+            "Type": "LockOnInteractionTarget",
+            "TargetSlot": "InteractionTarget"
+          }
+        ]
+      },
+      {
+        "Enabled": true,
+        "TreeMode": true,
+        "Instructions": [
+          {
+            "InvertTreeModeResult": true,
+            "Sensor": {
+              "Type": "Not",
+              "Sensor": {
+                "Type": "State",
+                "State": "Seated"
+              }
+            },
+            "Actions": [
+              {
+                "Type": "Nothing"
+              }
+            ]
+          },
+          {
+            "Continue": true,
+            "InvertTreeModeResult": true,
+            "Sensor": {
+              "Type": "Any"
+            },
+            "Actions": [
+              {
+                "Type": "SetInteractable",
+                "Hint": "tavernthyme.interaction.patron.order",
+                "Interactable": true
+              }
+            ]
+          },
+          {
+            "Sensor": {
+              "Type": "HasInteracted"
+            },
+            "Instructions": [
+              {
+                "Sensor": {
+                  "Type": "Target",
+                  "Filters": [
+                    {
+                      "Type": "ItemInHand",
+                      "Items": { "Compute": "AttractiveItemSet" },
+                      "Enabled": { "Compute": "!isEmptyStringArray(AttractiveItemSet)" },
+                      "Hand": "Main"
+                    }
+                  ],
+                  "TargetSlot": "InteractionTarget"
+                },
+                "Actions": [
+                  {
+                    "Type": "Inventory",
+                    "Count": 1,
+                    "Operation": "RemoveHeldItem",
+                    "UseTarget": true
+                  },
+                  {
+                    "Type": "SpawnParticles",
+                    "ParticleSystem": "Hearts",
+                    "TargetNodeName": "Head"
+                  },
+                  {
+                    "Type": "SetInteractable",
+                    "Interactable": false
+                  },
+                  {
+                    "Type": "State",
+                    "State": "Eatting"
+                  }
+                ]
+              },
+              {
+                "Actions": [
+                  {
+                    "Type": "PlayAnimation",
+                    "Slot": "Status",
+                    "Animation": "Alerted"
+                  },
+                  {
+                    "Type": "SpawnParticles",
+                    "ParticleSystem": { "Compute": "AttractiveItemSetParticles" },
+                    "TargetNodeName": "Head"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Actions": [
+          {
+            "Type": "SetInteractable",
+            "Interactable": false,
+            "Hint": "ahhhh"
+          }
+        ]
+      }
+    ]
+  },
+  "BusyStates": [ "Idle", "Eatting" ],
+  "DefaultPlayerAttitude": "Friendly",
+  "SpawnParticles": "Teleport"
+}

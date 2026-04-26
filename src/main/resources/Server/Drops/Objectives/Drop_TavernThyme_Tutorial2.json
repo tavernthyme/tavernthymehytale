@@ -1,0 +1,23 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Thyme_Stove",
+          "QuantityMin": 1,
+          "QuantityMax": 1
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Basil_Chair",
+          "QuantityMin": 3,
+          "QuantityMax": 3
+        }
+      }
+    ]
+  }
+}

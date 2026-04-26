@@ -1,0 +1,25 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Basil_Chair"
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Basil_Table"
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "PrefabTavernPlacement_Tier1"
+        }
+      }
+    ]
+  }
+}

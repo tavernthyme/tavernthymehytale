@@ -1,0 +1,10 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Tavern_Thyme_Patron",
+  "Modify": {
+    "Appearance": "BagelsMom_Patron",
+    "AttractiveItemSetParticles": "Want_Food_FruitSalad",
+    "AttractiveItemSet": [ "TT_Food_Salad_Fruit" ]
+  },
+  "Parameters": { }
+}

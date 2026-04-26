@@ -1,0 +1,10 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Tavern_Thyme_Patron",
+  "Modify": {
+    "Appearance": "Mage4Hire_Patron",
+    "AttractiveItemSetParticles": "Want_Food_ShroomSkewer",
+    "AttractiveItemSet": [ "TT_Food_Mushroom_Skewer" ]
+  },
+  "Parameters": { }
+}

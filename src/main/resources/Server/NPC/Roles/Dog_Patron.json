@@ -1,0 +1,24 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_For_TT_Testing_Copy",
+  "Modify": {
+    "Appearance": "Dog_Patron",
+    "DropList": "Drop_Patron",
+    "patienceTimeRange": [
+      25,
+      25
+    ],
+    "WalkSpeed": 2.5,
+    "SitAndEatAnim": "Eat",
+    "AttractiveItemSetParticles": "Want_Food_Carrot",
+    "AttractiveItemSet": [
+      "Plant_Crop_Carrot_Item"
+    ]
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Human_Patron.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

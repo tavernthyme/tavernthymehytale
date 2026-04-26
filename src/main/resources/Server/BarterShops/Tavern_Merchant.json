@@ -1,56 +1,440 @@
 {
-  "DisplayNameKey": "server.barter.tavern_merchant.title",
+  "DisplayNameKey": "tavernthyme.barter.tavern_merchant.title",
   "RefreshInterval": {
-    "Days": 3
+    "Days": 1
   },
   "RestockHour": 6,
   "TradeSlots": [
     {
       "Type": "Fixed",
       "Trade": {
-        "Output": { "ItemId": "Thyme_Stool", "Quantity": 1 },
-        "Input": [{ "ItemId": "Thyme_Coins", "Quantity": 15 }],
+        "Output": {
+          "ItemId": "Thyme_Essence",
+          "Quantity": 10
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 10
+          }
+        ],
         "Stock": 10
       }
     },
     {
       "Type": "Fixed",
       "Trade": {
-        "Output": { "ItemId": "Thyme_Chair", "Quantity": 1 },
-        "Input": [{ "ItemId": "Thyme_Coins", "Quantity": 18 }],
+        "Output": {
+          "ItemId": "Deco_Tavern_Thyme_Tankard",
+          "Quantity": 5
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 1
+          }
+        ],
         "Stock": 10
       }
     },
     {
       "Type": "Fixed",
       "Trade": {
-        "Output": { "ItemId": "Thyme_Table", "Quantity": 1 },
-        "Input": [{ "ItemId": "Thyme_Coins", "Quantity": 60 }],
+        "Output": {
+          "ItemId": "Thyme_Essence",
+          "Quantity": 10
+        },
+        "Input": [
+          {
+            "ItemId": "Ingredient_Fibre",
+            "Quantity": 50
+          }
+        ],
         "Stock": 10
       }
     },
     {
       "Type": "Fixed",
       "Trade": {
-        "Output": { "ItemId": "Ingredient_Stick", "Quantity": 500 },
-        "Input": [{ "ItemId": "Thyme_Coins", "Quantity": 10 }],
+        "Output": {
+          "ItemId": "Tavern_Thyme_Sign_Tier1",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 5
+          }
+        ],
+        "Stock": 1
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Tavern_Thyme_Sign_Tier2",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 100
+          }
+        ],
+        "Stock": 1
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Tavern_Thyme_Sign_Tier3",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 250
+          }
+        ],
+        "Stock": 1
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Basil_Stool",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 5
+          }
+        ],
+        "Stock": 20
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rosemary_Stool",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 20
+          }
+        ],
+        "Stock": 20
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Thyme_Stool",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 45
+          }
+        ],
+        "Stock": 20
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Basil_Chair",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 5
+          }
+        ],
+        "Stock": 20
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rosemary_Chair",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 20
+          }
+        ],
+        "Stock": 20
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Thyme_Chair",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 45
+          }
+        ],
+        "Stock": 20
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Basil_Bar",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 10
+          }
+        ],
         "Stock": 10
       }
     },
     {
       "Type": "Fixed",
       "Trade": {
-        "Output": { "ItemId": "Ingredient_Fibre", "Quantity": 500 },
-        "Input": [{ "ItemId": "Thyme_Coins", "Quantity": 10 }],
+        "Output": {
+          "ItemId": "Rosemary_Bar",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 30
+          }
+        ],
         "Stock": 10
       }
     },
     {
       "Type": "Fixed",
       "Trade": {
-        "Output": { "ItemId": "Thyme_Essence", "Quantity": 10 },
-        "Input": [{ "ItemId": "Thyme_Coins", "Quantity": 25 }],
+        "Output": {
+          "ItemId": "Thyme_Bar",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 60
+          }
+        ],
         "Stock": 10
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Basil_Table",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 15
+          }
+        ],
+        "Stock": 10
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Rosemary_Table",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 40
+          }
+        ],
+        "Stock": 10
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Thyme_Table",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 75
+          }
+        ],
+        "Stock": 10
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "PrefabTavernPlacement_Tier1",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 5
+          }
+        ],
+        "Stock": 1
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "PrefabTavernPlacement_Tier2",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 1
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "PrefabTavernPlacement_Tier3",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 100
+          }
+        ],
+        "Stock": 1
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Thyme_Water_Barrel",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 5
+          }
+        ],
+        "Stock": 5
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Thyme_Juice_Barrel",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 25
+          }
+        ],
+        "Stock": 5
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Thyme_Stove",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 5
+          }
+        ],
+        "Stock": 1
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Thyme_Beer_Barrel",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 5
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Thyme_Wine_Barrel",
+          "Quantity": 1
+        },
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 75
+          }
+        ],
+        "Stock": 5
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Thyme_Information_Page",
+          "Quantity": 1
+        },
+        "Stock": 1,
+        "Input": [
+          {
+            "ItemId": "Thyme_Coins",
+            "Quantity": 1
+          }
+        ]
       }
     }
   ]

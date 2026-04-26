@@ -1,0 +1,44 @@
+{
+  "TaskSets": [
+    {
+      "Tasks": [
+        {
+          "Type": "PlaceBlock",
+          "BlockTagOrItemId": {
+            "ItemId": "Thyme_Water_Barrel"
+          },
+          "Count": 1
+        },
+        {
+          "Type": "Gather",
+          "BlockTagOrItemId": {
+            "BlockTag": "WaterFilledTankard"
+          }
+        }
+      ]
+    },
+    {
+      "Tasks": [
+        {
+          "Type": "UseEntity",
+          "TaskId": "Merchant_Interact",
+          "Count": 1
+        }
+      ]
+    }
+  ],
+  "Completions": [
+    {
+      "Type": "GiveItems",
+      "DropList": "Drop_TavernThyme_Tutorial4"
+    },
+    {
+      "Type": "PlaySound",
+      "SoundId": "SFX_Sleep_Notification"
+    },
+    {
+      "Type": "ShowDialog",
+      "DialogId": "TutorialDialog3"
+    }
+  ]
+}

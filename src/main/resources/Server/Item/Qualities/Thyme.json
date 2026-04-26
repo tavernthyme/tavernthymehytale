@@ -1,15 +1,16 @@
 {
   "QualityValue": 10,
-  "ItemTooltipTexture": "UI/ItemQualities/Tooltips/ItemTooltipLegendary.png",
-  "ItemTooltipArrowTexture": "UI/ItemQualities/Tooltips/ItemTooltipLegendaryArrow.png",
-  "SlotTexture": "UI/ItemQualities/Slots/SlotLegendary.png",
-  "BlockSlotTexture": "UI/ItemQualities/Slots/SlotLegendary.png",
-  "SpecialSlotTexture": "UI/ItemQualities/Slots/SlotLegendary.png",
+  "ItemTooltipTexture": "UI/ItemQualities/Tooltips/ItemTooltipThyme.png",
+  "ItemTooltipArrowTexture": "UI/ItemQualities/Tooltips/ItemTooltipThymeArrow.png",
+  "SlotTexture": "UI/ItemQualities/Slots/SlotThyme.png",
+  "BlockSlotTexture": "UI/ItemQualities/Slots/SlotThyme.png",
+  "SpecialSlotTexture": "UI/ItemQualities/Slots/SlotThyme.png",
   "TextColor": "#13bd75",
-  "LocalizationKey": "Tavern Thyme",
+  "LocalizationKey": "tavernthyme.items.quality",
   "VisibleQualityLabel": true,
-  "RenderSpecialSlot": true,
   "ItemEntityConfig": {
-    "ParticleSystemId": "Drop_Legendary"
-  }
+    "ParticleSystemId": "Drop_Legendary",
+    "ParticleColor": "#13bd75"
+  },
+  "RenderSpecialSlot": true
 }

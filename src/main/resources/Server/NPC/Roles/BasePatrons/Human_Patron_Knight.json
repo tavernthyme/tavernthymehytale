@@ -1,0 +1,10 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Tavern_Thyme_Patron",
+  "Modify": {
+    "Appearance": "Knight_Patron",
+    "AttractiveItemSetParticles": "Want_Food_Wine",
+    "AttractiveItemSet": [ "*Deco_Tavern_Thyme_Tankard_State_Filled_Wine" ]
+  },
+  "Parameters": { }
+}

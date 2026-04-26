@@ -1,0 +1,72 @@
+{
+  "Type": "Simple",
+  "RunTime": 0.1,
+  "Next": {
+    "Type": "RefillContainerNonFluid",
+    "States": {
+      "Filled_Water": {
+        "AllowedFluids": [
+          "Water_Source",
+          "Water",
+          "Thyme_Water_Barrel"
+        ],
+        "Allowed Blocks": [
+          "Thyme_Water_Barrel"
+        ],
+        "Durability": 5
+      },
+      "Filled_Juice": {
+        "AllowedFluids": [
+          "Thyme_Juice_Barrel"
+        ],
+        "Allowed Blocks": [
+          "Thyme_Juice_Barrel"
+        ]
+      },
+      "Filled_Wine": {
+        "Allowed Blocks": [
+          "Thyme_Wine_Barrel"
+        ]
+      },
+      "Filled_Beer": {
+        "Allowed Blocks": [
+          "Thyme_Beer_Barrel"
+        ]
+      }
+    },
+    "RunTime": 0.1,
+    "Failed": {
+      "Type": "BlockCondition",
+      "Matchers": [
+        {
+          "Block": {
+            "Id": "Thyme_Beer_Barrel"
+          }
+        },
+        {
+          "Block": {
+            "Id": "Thyme_Juice_Barrel"
+          }
+        },
+        {
+          "Block": {
+            "Id": "Thyme_Water_Barrel"
+          }
+        },
+        {
+          "Block": {
+            "Id": "Thyme_Wine_Barrel"
+          }
+        }
+      ],
+      "UseLatestTarget": true,
+      "Next": {
+        "Type": "Simple",
+        "Effects": {
+          "WorldSoundEventId": "SFX_Mug_Fill",
+          "LocalSoundEventId": "SFX_Mug_Fill_Local"
+        }
+      }
+    }
+  }
+}

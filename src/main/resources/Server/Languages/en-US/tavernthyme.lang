@@ -1,0 +1,194 @@
+# === pack loaded ===
+event.packloaded = [ Tavern Thyme Mod Loaded ]
+
+# === commands ===
+commands.spawningPatrons = The Tavern Has Opened!
+commands.stoppingPatrons = The Tavern Has Closed for Now.
+
+
+# === barter/merchant ===
+barter.tavern_merchant.title = Tymothy Thyrelius
+
+
+# === items ===
+items.thyme_basil_chair.desc = A chair that one patron can sit on.
+items.thyme_basil_chair.name = Basil Chair
+
+items.thyme_basil_stool.desc = A plain, but functional, seat. Fits one patron.
+items.thyme_basil_stool.name = Basil Stool
+
+items.thyme_basil_bar.desc = You could just hand drinks without a nice bar. But wouldn't it be better to adminster sage advice and sling drinks from a bar?!
+items.thyme_basil_bar.name = Basil Bar
+
+items.thyme_basil_table.desc = A simple table looking for a good home. It may be a little rickety, but that just lends an air of scrappy charm to the tavern. Accomodates four patrons.
+items.thyme_basil_table.name = Basil Table
+
+items.thyme_beer_barrel.desc = Perfect for quaffing after a delicious bite of food.
+items.thyme_beer_barrel.name = Barrel of Beer
+
+items.thyme_juice_barrel.desc = When you want flavor in your hydration.
+items.thyme_juice_barrel.name = Barrel of Juice
+
+items.thyme_ledger.desc = A leather-bound ledger. There's a preserved bundle of thyme being used as a bookmark.
+items.thyme_ledger.name = Ledger
+
+items.thyme_mushroom_salad.desc = A bounty of mushrooms on a bed of greens. You've infused this salad with thyme essence, which will result in payments a regular mushroom salad won't get you.
+items.thyme_mushroom_salad.name = ~Mushroom Salad~
+
+items.thyme_mushroom_skewer.desc = Another classic bar food that's been soaking up thyme essence, a vegetarian mainstay.
+items.thyme_mushroom_skewer.name = ~Mushroom Skewer~
+
+items.thyme_fruit_skewer.desc = A kebab of flame roasted, thyme infused fruits. Goes well with a drink.
+items.thyme_fruit_skewer.name = ~Fruit Skewer~
+
+items.thyme_meat_skewer.desc = A classic kebab of cooked meat, infused with thyme. A classic bar and survival food.
+items.thyme_meat_skewer.name = ~Meat Skewer~
+
+items.thyme_rosemary_bar.desc = A nicer bar than the basil bar. This handsome piece of furniture serves as a centerpiece in a reputable establishment.
+items.thyme_rosemary_bar.name = Rosemary Bar
+
+items.thyme_rosemary_chair.desc = A chair made with fine fabrics and wood.
+items.thyme_rosemary_chair.name = Rosemary Chair
+
+items.thyme_rosemary_stool.desc = A stool for one, still seats one, but much more comfortable than a basil chair.
+items.thyme_rosemary_stool.name = Rosemary Stool
+
+items.thyme_rosemary_table.desc = The product of dilligent woodworking, the Rosemary table doesn't just look nice, patrons know that they can depend on this table to support plates, tankards, and even themselves. Four patrons can comfortably array themselves around this table.
+items.thyme_rosemary_table.name = Rosemary Table
+
+items.thyme_scarecrow.desc = A guardian of fields. A menace to pests. There's something about this fellow, but you can't put your finger on it.
+items.thyme_scarecrow.name = Scarecrow?
+
+items.thyme_small_tavern.desc = The materials, blueprint required for a pop-up stall. Where did this design come from?\n\nHas a 8 x 7 x 6 footprint.\n\nAlways faces North.
+items.thyme_small_tavern.name = Small Tavern
+
+items.thyme_medium_tavern.desc = The materials, blueprint required for a small tavern that can fit about 12 patrons comfortably. Where did this design come from?\n\nHas a 25 x 21 x 12 footprint.\n\nAlways faces North.
+items.thyme_medium_tavern.name = Medium Tavern
+
+items.thyme_large_tavern.desc = The materials, blueprint required for a larger tavern that can fit about 20 patrons comfortably. Where did this design come from?\n\nHas a 27 x 27 x 18 footprint.\n\nAlways faces North.
+items.thyme_large_tavern.name = Large Tavern
+
+items.thyme_thyme_bar.desc = The acme of bar technology, this bar suffuses the tavern with fresh thyme scents. The centerpiece of the finest of establishments.
+items.thyme_thyme_bar.name = Thyme Bar
+
+items.thyme_thyme_chair.desc = Shaped by a true artisan and carved from fine woods, this chair will not be found lacking. Seriously, if a patron has a problem with this chair, just cut your losses, the patron just wants to complain.
+items.thyme_thyme_chair.name = Thyme Chair
+
+items.thyme_thyme_coins_10.desc = A bundle of ten thyme coins on a string. What does the merchant do with all those materials?
+items.thyme_thyme_coins_10.name = Ten Thyme Coins
+
+items.thyme_thyme_coins.desc = A shiny coin, with a sprig of thyme minted on it.
+items.thyme_thyme_coins.name = Thyme Coin
+
+items.thyme_thyme_essence.desc = The magically crystallized essence of pure Thyme will ensure we outperform any other tavern. Where does it come from? I don't have the thyme to explain! Oh ho ho ho!
+items.thyme_thyme_essence.name = Thyme Essence
+
+items.thyme_thyme_stool.desc = Carved from fine woods and shaped by a true artisan. This stool has been infused with a hint of the soul of thyme itself. It's herbal scent fills patrons with the courage to eat and drink even more than they would have otherwise.
+items.thyme_thyme_stool.name = Thyme Stool
+
+items.thyme_thyme_stove.desc = You're gonna need this to infuse thyme essence into delicious food!
+items.thyme_thyme_stove.name = Thyme Stove
+
+items.thyme_thyme_table.desc = The acme of table technology, now with thyme essence! Why settle for just a place where you can drink and eat when your table itself can enhance your enjoyement of life! These tables can accomodate four patrons.
+items.thyme_thyme_table.name = Thyme Table
+
+items.thyme_vegetable_skewer.desc = Simple grilled vegetables on a skewer. Now with thyme essence!
+items.thyme_vegetable_skewer.name = ~Vegetable Skewer~
+
+items.thyme_water_barrel.desc = Cool. Refreshing. Healthy. Not infused with thyme!
+items.thyme_water_barrel.name = Barrel of Water
+
+items.thyme_wildberry_salad.desc = A salad of wildberries, greens and infused with thyme essence. The thyme makes it better you see.
+items.thyme_wildberry_salad.name = ~Wildberry Salad~
+
+items.thyme_wine_barrel.desc = They say there is truth in wine. Perhaps that's true. What is true is that patrons will pay handthymley for wine.
+items.thyme_wine_barrel.name = Barrel of Wine
+
+items.thyme_tankard.desc = A vessel of capable of holding any variety of liquid. Use this on a barrel to fill it with a patron's desired drink!
+items.thyme_tankard.name = Tankard
+items.thyme_tankard_water.desc = Healthy. Cool. Refreshing. A tankard of clean, cool water.
+items.thyme_tankard_water.name = Tankard of Water
+items.thyme_tankard_juice.desc = It's a tankard filled with juice. What type of juice? Less questions, more flavored hydration!
+items.thyme_tankard_juice.name = Tankard of Juice
+items.thyme_tankard_wine.desc = For the patron with a refined palette and more lavish tastes. 
+items.thyme_tankard_wine.name = Tankard of Wine
+items.thyme_tankard_beer.desc = Your customers don't ask where you sourced this beer, all they care about is that it's refreshing and fun to drink.
+items.thyme_tankard_beer.name = Tankard of Beer
+
+items.thyme_sign.desc = Interact with a placed sign to let patrons know you're open for business. Interact with it again to close up shop.
+items.thyme_sign.name = Tavern Sign
+
+items.thyme_sign_2.desc = Interact with a placed sign to let wealthier patrons know you're open for business. Interact with it again to close up shop.
+items.thyme_sign_2.name = Tavern Sign
+
+items.thyme_sign_3.desc = Interact with a placed sign to let VERY WEALTHY patrons know you're open for business. Interact with it again to close up shop.
+items.thyme_sign_3.name = Tavern Sign
+
+items.thyme_almanac.name = Thyme Almanac
+items.thyme_almanac.desc = It feels like its calling to something... or someone?
+
+items.infopage.name = Helpful Information
+items.infopage.desc = Tymothy wanted you to have this just in case you get stumped on your Tavern Keeping journey!
+
+items.quality = Tavern Thyme
+
+# === interactions ===
+interaction.tavern_sign.open = Press [{key}] to Open Tavern
+interaction.tavern_sign.close = Press [{key}] to Close Tavern
+interaction.tavern_sign.closingtime = The Tavern Has Closed for Now
+interaction.tavern_sign.maximumnumber = The maximum number of Tavern Signs have been placed.
+
+interaction.barrel.use = Hold [{key}] with Tankard
+interaction.patron.order = Press [{key}] to Serve
+interaction.merchant.talk = Press [{key}] to Speak
+interaction.prefab.open = Hold [{key}] to Open the Box
+
+
+# === npc roles ===
+npcRoles.merchant.name = Tymothy Thyrelius
+npcRoles.patron.name = Patron
+
+
+# === tutorial ===
+tutorial.accept = [ Accept Quest ]
+tutorial.leave = [ Leave ]
+tutorial.begin = [ Sounds good! Where do we start? ]
+tutorial.later = [ Maybe some other thyme. ]
+tutorial.thankyou = [ Thank You! ]
+
+tutorialspecial.page0.content0 = Special Page!
+
+tutorial0.page0.content0 = “For freeing me from the devilish prison, I, Tymothy Thyrelius tavern keeper extraordinaire offer my sincere thanks.”
+tutorial0.page0.content1 = Tymothy drinks in the surroundings gratefully. As his eyes find yours again he notices the Ledger in your hands. A complicated look flits across his face before he gives a wide smile. You swear the scent of thyme suffuses the air with every breath he takes.
+tutorial0.page0.content2 = “Say friend, what say to starting a tavern here? It may seem a bit out of the way. But with my expertise and your gumption we shall soon be sailing into prosperity!”
+
+tutorial0.page1.content0 = “Excellent, before we worry about what we are offering the fine folk of Orbis we need at least three things. Fret not my friend, I, Tymothy Thyrelius, tavern-keeper extraordinaire, will teach you what is necessary.”
+
+tutorial0.page2.content0 = The merchant’s wide smile dims. The mask of confidence slips. You see in his eyes the encroaching darkness of despair creep forward for an instant. The mask snaps back into place, so quickly you question what you just saw.
+tutorial0.page2.content1 = The wide smile comes back in full force.
+tutorial0.page2.content2 = “No worries my friend. If you ever change your mind, I would be happy to induct you into the guild of tavern-keepers.”
+tutorial0.page2.content3 = Tymothy gives you a short bow before wandering off.
+
+tutorial1.page0.content0 = “Before anything else, we need a place for our precious patrons to partake in rest, relaxation. Given our humble beginnings, we may not need a grand building, though if you are ambitious I would never stop you from creating such a venue. Weary travelers would be quite happy to be served at a table under the stars, so long as the food and drink are good.”
+tutorial1.page0.content1 = Tymothy reaches into his pack and pulls out a dusty stool and a small table.
+tutorial1.page0.content2 = “When you are satisfied with how your tavern is shaped, simply place down this stool and table within the tavern. When that has been completed, return to me, Tymothy Thyrelius, tavern-keeper extraordinaire for our next steps.”
+
+tutorial2.page0.content0 = “Our first step has been completed. Now we must complete our second goal. Once weary travelers have dealt with their tired feed, they will inevitably want to address other concerns. What rejuvenates the body and soul after a long day of travel? Certainly one’s own pillow, but more importantly for a tavern, victuals and refreshing drinks. Here is a specially crafted stove from one of my, Tymothy Thyrelius, tavern-keeper extraordinaire’s previous ventures, may it serve you well.”
+tutorial2.page0.content1 = “Use this stove and create a meal you would normally make. The only difference is that you should try infusing your food with the essence I’ve given you already.”
+tutorial2.page0.content2 = “Bring me five samples of food you may serve at this tavern.”
+
+tutorial2.page1.content0 = “This will do quite well. See how fragrant and most importantly, different this food is to normally sourced meals? This will be our competitive advantage! Here, more coin and essence, consider them an investment in our future ventures.”
+
+tutorial2.page2.content0 = “I am eager to see what you will create with the power of Thyme Essence. Please come back when you have made five thyme infused dishes.”
+
+# === UI ===
+customUI.prefabBuilder.title = Tavern Builder
+customUI.prefabBuilder.bodytext = The box Tymothy gave you bustles with a strong energy you can't really explain...\nWhy not place it down and see what is inside?\nIt seems to always wants to face NORTH. 
+customUI.prefabBuilder.warning = [ You cannot undo opening the box ]
+
+customUI.prefabSmall.title = Pop-Up Tavern
+customUI.prefabSmall.details = Reserve a 8 x 7 x 6 area!
+customUI.prefabMedium.title = Cozy Tavern
+customUI.prefabMedium.details = Reserve a 25 x 21 x 12 area!
+customUI.prefabLarge.title = Bustling Tavern
+customUI.prefabLarge.details = Reserve a 27 x 27 x 18 area!

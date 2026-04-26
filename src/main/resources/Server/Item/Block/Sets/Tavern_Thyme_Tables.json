@@ -1,0 +1,10 @@
+{
+  "IncludeBlockTypes": [
+    "Basil_Table",
+    "Basil_Bar",
+    "Rosemary_Table",
+    "Rosemary_Bar",
+    "Thyme_Table",
+    "Thyme_Bar"
+  ]
+}

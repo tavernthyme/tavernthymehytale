@@ -1,0 +1,13 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Tavern_Thyme_Patron",
+  "Modify": {
+    "Appearance": "Josepher_Patron",
+    "DropList": "Drop_Patron",
+    "patienceTimeRange": [ 45, 60 ],
+    "AttractiveItemSetParticles": "Want_Food_ShroomSkewer",
+    "AttractiveItemSet": [ "TT_Food_Mushroom_Skewer" ],
+    "desiredSeatingBlocks": "Tavern_Thyme_Seats_T2"
+  },
+  "Parameters": { }
+}

@@ -4,7 +4,7 @@ Group {
   LayoutMode: Center;
 
   $C.@DecoratedContainer {
-    @CloseButton = true;
+    @CloseButton = false;
     Anchor: (Width: 600, Height: 400);
 
     #Title {

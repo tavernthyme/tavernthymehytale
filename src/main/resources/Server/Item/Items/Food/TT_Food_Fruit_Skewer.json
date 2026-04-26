@@ -1,0 +1,112 @@
+{
+  "TranslationProperties": {
+    "Name": "tavernthyme.items.thyme_fruit_skewer.name",
+    "Description": "tavernthyme.items.thyme_fruit_skewer.desc"
+  },
+  "Parent": "Template_Food",
+  "Interactions": {
+    "Secondary": "Root_Secondary_Consume_Food_T2"
+  },
+  "Quality": "Thyme",
+  "Icon": "Icons/ItemsGenerated/TT_Food_Fruit_Skewer.png",
+  "PlayerAnimationsId": {
+    "Parent": "Item",
+    "Animations": {
+      "Consume": {
+        "FirstPerson": "Characters/Animations/Items/Main_Handed/Item/Attacks/Eat_Side/Eat_Side_FPS.blockyanim",
+        "ThirdPerson": "Characters/Animations/Items/Main_Handed/Item/Attacks/Eat_Side/Eat_Side.blockyanim",
+        "Speed": 1,
+        "Looping": true
+      }
+    }
+  },
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "CustomModel": "Items/Consumables/Food/Fruit_Skewer.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Food/Thyme_Fruit_Sewer_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#f2de88"
+  },
+  "InteractionVars": {
+    "Consume_Charge": {
+      "Interactions": [
+        {
+          "Parent": "Consume_Charge_Food_T1_Inner",
+          "Effects": {
+            "Particles": [
+              {
+                "SystemId": "Food_Eat",
+                "Color": "#E5E591",
+                "TargetNodeName": "Mouth",
+                "TargetEntityPart": "Entity"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "Effect": {
+      "Interactions": [
+        {
+          "Type": "ApplyEffect",
+          "EffectId": "Food_Instant_Heal_T2"
+        },
+        "HealthRegen_TierCheck_T2",
+        "FruitVeggie_TierCheck_T2"
+      ]
+    }
+  },
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "ItemId": "Ingredient_Stick"
+      },
+      {
+        "ResourceTypeId": "Fruits",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "Thyme_Essence"
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "TT_Food_Fruit_Skewer"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "ThymeCookingbench",
+        "Categories": [
+          "Prepared"
+        ]
+      }
+    ]
+  },
+  "ItemLevel": 2,
+  "MaxStack": 25,
+  "DropOnDeath": true,
+  "Set": "Tavern_Thyme_Food",
+  "IconProperties": {
+    "Scale": 0.8,
+    "Rotation": [
+      174,
+      115,
+      70
+    ],
+    "Translation": [
+      -2,
+      1
+    ]
+  },
+  "Tags": {
+    "ThymeFood": []
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "TranslationProperties": {
+    "Name": "tavernthyme.items.thyme_small_tavern.name",
+    "Description": "tavernthyme.items.thyme_small_tavern.desc"
+  },
+  "ItemLevel": 15,
+  "Quality": "Thyme",
+  "MaxStack": 1,
+  "Icon": "Icons/ItemsGenerated/Deco_Moving_Box.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "PlayerAnimationsId": "Block",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Group": "Wood",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods"
+      }
+    },
+    "BlockParticleSetId": "Dust",
+    "ParticleColor": "#c49a6c",
+    "BlockSoundSetId": "Cloth",
+    "CustomModel": "Blocks/Hypixel/Hyspace/Moving_Boxes/Moving_Box_1x1.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Miscellaneous/MovingBox/Moving_Box_T1.png"
+      }
+    ],
+    "RandomRotation": "YawStep90",
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Serial",
+            "Interactions": [
+              {
+                "Type": "Simple",
+                "Effects": {
+                  "LocalSoundEventId": "SFX_Prefab_Building"
+                },
+                "CancelOnItemChange": true
+              },
+              {
+                "Type": "Charging",
+                "Effects": {
+                  "ClearAnimationOnFinish": true,
+                  "ClearSoundEventOnFinish": true,
+                  "FirstPersonParticles": [
+                    {
+                      "SystemId": "Rings_Rings",
+                      "TargetEntityPart": "PrimaryItem"
+                    }
+                  ]
+                },
+                "HorizontalSpeedMultiplier": 0.4,
+                "Next": {
+                  "4.0": {
+                    "Type": "Serial",
+                    "Interactions": [
+                      {
+                        "Type": "BreakBlock",
+                        "UseLatestTarget": true
+                      },
+                      {
+                        "Type": "SpawnPrefab",
+                        "PrefabPath": "Tavern_Prefab_T1.prefab.json",
+                        "OriginSource": "Block"
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "BlockEntity": {
+      "Components": {
+        "BenchBlock": {
+          "TierLevel": 1
+        }
+      }
+    },
+    "InteractionHint": "tavernthyme.interaction.prefab.open"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Wood_Planks"
+    },
+    {
+      "Id": "Fuel"
+    },
+    {
+      "Id": "Charcoal"
+    },
+    {
+      "Id": "Wood_All"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Wood"
+    ],
+    "Family": [
+      "Blackwood"
+    ]
+  },
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45.0,
+      22.5
+    ],
+    "Translation": [
+      0.0,
+      -13.5
+    ]
+  },
+  "HudUI": [
+    {
+      "Type": "Hud",
+      "Path": "Hud/PrefabHUDOverlayS.ui"
+    }
+  ]
+}

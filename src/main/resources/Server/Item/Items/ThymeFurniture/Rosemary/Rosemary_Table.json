@@ -1,0 +1,85 @@
+{
+  "TranslationProperties": {
+    "Name": "tavernthyme.items.thyme_rosemary_table.name",
+    "Description": "tavernthyme.items.thyme_rosemary_table.desc"
+  },
+  "PlayerAnimationsId": "Block",
+  "Categories": [
+    "Furniture.Furniture"
+  ],
+  "Set": "Furniture_Tavern_Thyme_Rosemary",
+  "Icon": "Icons/ItemsGenerated/Rosemary_Table.png",
+  "IconProperties": {
+    "Scale": 0.32,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      -22,
+      -20
+    ]
+  },
+  "BlockType": {
+    "BlockParticleSetId": "Wood",
+    "CustomModel": "Blocks/Furniture/Rosemary Set/Rosemary_Table_Model.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Furniture/Rosemary Set/Rosemary_Table_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "DrawType": "Model",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods"
+      }
+    },
+    "Group": "Wood",
+    "HitboxType": "Table",
+    "Material": "Solid",
+    "Opacity": "Transparent",
+    "ParticleColor": "#543022",
+    "Supporting": {
+      "Up": [
+        {}
+      ]
+    },
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "BlockSoundSetId": "Wood",
+    "VariantRotation": "NESW",
+    "PlacementSettings": {
+      "BlockPreviewVisibility": "AlwaysVisible"
+    }
+  },
+  "Model": "Blocks/Furniture/Rosemary Set/Rosemary_Table_Model.blockymodel",
+  "Texture": "Blocks/Furniture/Rosemary Set/Rosemary_Table_Texture.png",
+  "ResourceTypes": [
+    {
+      "Id": "Fuel"
+    },
+    {
+      "Id": "Charcoal"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Furniture"
+    ],
+    "Family": [
+      "Tavern"
+    ]
+  },
+  "Scale": 0.6,
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "Quality": "Thyme",
+  "MaxStack": 1
+}

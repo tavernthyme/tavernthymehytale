@@ -1,0 +1,13 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Tavern_Thyme_Patron",
+  "Modify": {
+    "Appearance": "Default_Patron",
+    "WalkSpeed": 1.5,
+    "AttractiveItemSetParticles": "Want_Food_Water",
+    "AttractiveItemSet": [
+      "*Deco_Tavern_Thyme_Tankard_State_Filled_Water"
+    ]
+  },
+  "Parameters": {}
+}

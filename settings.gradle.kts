@@ -1,11 +1,9 @@
-rootProject.name = "dev.hytalemodding"
+rootProject.name = "Tavern Thyme"
 
 plugins {
     // See documentation on https://scaffoldit.dev
     id("dev.scaffoldit") version "0.2.+"
 }
-
-
 
 // Would you like to do a split project?
 // Create a folder named "common", then configure details with `common { }`
@@ -23,8 +21,8 @@ hytale {
     }
 
     manifest {
-        Group = "HytaleModding"
-        Name = "TavernThymeUI"
-        Main = "dev.hytalemodding.TavernThymePlugin"
+        Group = "BnB Studios"
+        Name = "Tavern Thyme"
+        Main = "com.github.tavernthyme.Main"
     }
 }

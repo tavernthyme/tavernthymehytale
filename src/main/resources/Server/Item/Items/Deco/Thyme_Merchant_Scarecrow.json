@@ -1,0 +1,85 @@
+{
+  "TranslationProperties": {
+    "Name": "tavernthyme.items.thyme_scarecrow.name",
+    "Description": "tavernthyme.items.thyme_scarecrow.desc"
+  },
+  "ItemLevel": 1,
+  "Icon": "Icons/ItemsGenerated/Thyme_Merchant_Scarecrow.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      {
+        "ResourceTypeId": "Wood_All",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Ingredient_Tree_Sap",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Ingredient_Fibre",
+        "Quantity": 50
+      },
+      {
+        "ItemId": "Ingredient_Life_Essence",
+        "Quantity": 25
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "Farmingbench",
+        "Categories": [
+          "Decorative"
+        ]
+      }
+    ]
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/MerchantItems/Thyme Scarecrow/Thyme_Scarecrow_Model.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Weight": 1,
+        "Texture": "Blocks/MerchantItems/Thyme Scarecrow/Thyme_Scarecrow_Texture.png"
+      }
+    ],
+    "HitboxType": "Scarecrow",
+    "VariantRotation": "NESW",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods"
+      }
+    },
+    "BlockParticleSetId": "Wood",
+    "BlockSoundSetId": "Wood"
+  },
+  "PlayerAnimationsId": "Block",
+  "IconProperties": {
+    "Scale": 0.37,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -37.1
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Deco"
+    ]
+  },
+  "Scale": 0.6,
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "Quality": "Thyme",
+  "MaxStack": 1
+}

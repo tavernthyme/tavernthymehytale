@@ -1,0 +1,19 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Tavern_Thyme_Patron",
+  "Modify": {
+    "Appearance": "Default_Patron",
+    "DropList": "Drop_Patron",
+    "patienceTimeRange": [
+      45,
+      60
+    ],
+    "WalkSpeed": 1.5,
+    "AttractiveItemSetParticles": "Want_Food_Carrot",
+    "AttractiveItemSet": [
+      "Plant_Crop_Carrot_Item"
+    ],
+    "desiredSeatingBlocks": "Tavern_Thyme_Seats_T2"
+  },
+  "Parameters": {}
+}

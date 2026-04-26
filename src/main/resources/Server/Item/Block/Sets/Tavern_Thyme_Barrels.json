@@ -1,0 +1,8 @@
+{
+  "IncludeBlockTypes": [
+    "Thyme_Beer_Barrel",
+    "Thyme_Juice_Barrel",
+    "Thyme_Water_Barrel",
+    "Thyme_Wine_Barrel"
+  ]
+}

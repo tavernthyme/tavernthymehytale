@@ -1,0 +1,11 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/TavernSign_Open_SFX.ogg"
+      ]
+    }
+  ],
+  "Volume": 10,
+  "Parent": "SFX_Attn_VeryQuiet"
+}

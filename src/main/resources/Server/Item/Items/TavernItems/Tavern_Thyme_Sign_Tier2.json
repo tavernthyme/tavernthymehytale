@@ -1,0 +1,175 @@
+{
+  "TranslationProperties": {
+    "Name": "tavernthyme.items.thyme_sign_2.name",
+    "Description": "tavernthyme.items.thyme_sign_2.desc"
+  },
+  "Icon": "Icons/ItemsGenerated/Tavern_Thyme_Sign_Tier2.png",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModelTexture": [
+      {
+        "Weight": 1,
+        "Texture": "Blocks/TavernItems/Thyme Signs/Thyme_Tavern_Sign_Tier2_Off.png"
+      }
+    ],
+    "HitboxType": "Bench_Salvage",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods"
+      }
+    },
+    "BlockParticleSetId": "Dust",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full",
+          "Support": "Ignored"
+        }
+      ]
+    },
+    "CustomModel": "Blocks/TavernItems/Thyme Signs/Thyme_Tavern_Sign.blockymodel",
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "ChangeState",
+            "Changes": {
+              "default": "On",
+              "On": "Off",
+              "Off": "On"
+            },
+            "UpdateBlockState": true,
+            "Next": {
+              "Type": "BlockCondition",
+              "Matchers": [
+                {
+                  "Block": {
+                    "State": "On"
+                  }
+                }
+              ],
+              "CancelOnItemChange": false,
+              "Next": {
+                "Type": "Command",
+                "Command": "tavernThymeSpawnPatronStart"
+              },
+              "Failed": {
+                "Type": "Command",
+                "Command": "tavernThymeSpawnPatronStop"
+              }
+            },
+            "CancelOnItemChange": false
+          }
+        ]
+      }
+    },
+    "State": {
+      "Definitions": {
+        "Off": {
+          "InteractionHint": "tavernthyme.interaction.tavern_sign.open",
+          "Light": null,
+          "Particles": null,
+          "InteractionSoundEventId": "SFX_Torch_Off",
+          "AmbientSoundEventId": null,
+          "CustomModelAnimation": "Blocks/Animations/Light/Light_Off.blockyanim",
+          "CustomModel": "Blocks/TavernItems/Thyme Signs/Thyme_Tavern_Sign.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/TavernItems/Thyme Signs/Thyme_Tavern_Sign_Tier2_Off.png"
+            }
+          ]
+        },
+        "On": {
+          "Particles": [
+            {
+              "TargetEntityPart": "PrimaryItem",
+              "SystemId": "Kweebec_Lantern",
+              "PositionOffset": {
+                "Y": 0.3
+              },
+              "Color": "#fff3d6"
+            }
+          ],
+          "InteractionHint": "tavernthyme.interaction.tavern_sign.close",
+          "InteractionSoundEventId": "SFX_Tavern_Sign_Open",
+          "CustomModel": "Blocks/TavernItems/Thyme Signs/Thyme_Tavern_Sign.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/TavernItems/Thyme Signs/Thyme_Tavern_Sign_Tier2_On.png"
+            }
+          ],
+          "Light": {
+            "Color": "#eda",
+            "Radius": 1
+          }
+        }
+      }
+    },
+    "InteractionHint": "tavernthyme.interaction.tavern_sign.open",
+    "CustomModelScale": 0.8,
+    "VariantRotation": "NESW",
+    "BlockSoundSetId": "Wood",
+    "BlockEntity": {
+      "Components": {
+        "TrackedPlacement": {
+          "BlockName": "Tavern_Thyme_Sign_Tier2"
+        }
+      }
+    }
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Deco"
+    ],
+    "TavernThymeSign": []
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "SoundEventId": "SFX_Tavern_Sign_Open",
+  "IconProperties": {
+    "Scale": 0.4,
+    "Rotation": [
+      5,
+      25,
+      1
+    ],
+    "Translation": [
+      -1,
+      -35
+    ]
+  },
+  "Texture": "Blocks/TavernItems/Thyme Signs/Thyme_Tavern_Sign_Tier2_On.png",
+  "Quality": "Thyme",
+  "Set": "Furniture_Tavern_Thyme_Rosemary",
+  "MaxStack": 1,
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "PlacementCountConditionForBlockList",
+          "Index": 1,
+          "LessThan": true,
+          "BlockIds": [
+            "Tavern_Thyme_Sign_Tier1",
+            "*Tavern_Thyme_Sign_Tier1_State_Definitions_On",
+            "*Tavern_Thyme_Sign_Tier1_State_Definitions_Off",
+            "Tavern_Thyme_Sign_Tier2",
+            "*Tavern_Thyme_Sign_Tier2_State_Definitions_On",
+            "*Tavern_Thyme_Sign_Tier2_State_Definitions_Off",
+            "Tavern_Thyme_Sign_Tier3",
+            "*Tavern_Thyme_Sign_Tier3_State_Definitions_On",
+            "*Tavern_Thyme_Sign_Tier3_State_Definitions_Off"
+          ],
+          "Failed": {
+            "Type": "SendMessage",
+            "Key": "tavernthyme.interaction.tavern_sign.maximumnumber"
+          },
+          "Next": "Block_Secondary"
+        }
+      ]
+    }
+  }
+}

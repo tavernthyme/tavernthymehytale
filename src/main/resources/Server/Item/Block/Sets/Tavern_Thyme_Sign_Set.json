@@ -1,0 +1,14 @@
+{
+  "IncludeBlockTypes": [
+    "Thyme_Tavern_Sign_Tier1",
+    "*Tavern_Thyme_Sign_Tier1_State_Definitions_On",
+    "*Tavern_Thyme_Sign_Tier1_State_Definitions_Off",
+    "Thyme_Tavern_Sign_Tier2",
+    "*Tavern_Thyme_Sign_Tier2_State_Definitions_On",
+    "*Tavern_Thyme_Sign_Tier2_State_Definitions_Off",
+    "Thyme_Tavern_Sign_Tier3",
+    "*Tavern_Thyme_Sign_Tier3_State_Definitions_On",
+    "*Tavern_Thyme_Sign_Tier3_State_Definitions_Off"
+  ],
+  "IncludeAll": false
+}

@@ -1,0 +1,91 @@
+$C = "../Common.ui";
+
+@ContainerHeight = 730;
+@MaterialSlotSize = 46;
+
+$C.@DecoratedContainer {
+  Anchor: (Left: 50, Top: 225, Width: 450, Bottom: 225);
+
+  #Title {
+    Group {
+      LayoutMode: Middle;
+      $C.@Title {
+        @Text = %tavernthyme.customUI.prefabBuilder.title;
+      }
+    }
+  }
+
+  #Content {
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 10, Bottom: 10);
+    }
+
+    Group #Artwork {
+        LayoutMode: Right;
+        Background: (TexturePath: "../Images/Taverns/Tavern_Tier_2.png");
+        Anchor: (Width: 400, Height: 250); 
+    }
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 10, Bottom: 10);
+    }
+
+    $C.@PanelSeparatorFancy {}
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 10, Bottom: 10);
+    }
+
+    Group {
+      LayoutMode: Middle;
+      $C.@Title {
+        @Text = %tavernthyme.customUI.prefabMedium.title;
+      }
+    }
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 10, Bottom: 10);
+    }
+
+    $C.@PanelSeparatorFancy {}
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 10, Bottom: 10);
+    }
+
+    Group {
+      LayoutMode: Middle;
+      Label {
+        Style: (...$C.@DefaultLabelStyle, Wrap: true, HorizontalAlignment: Center);
+        Text: %tavernthyme.customUI.prefabBuilder.bodytext;
+      }
+    }
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 10, Bottom: 10);
+    }
+
+    Group {
+      LayoutMode: Middle;
+      Label {
+        Style: (...$C.@DefaultLabelStyle, Wrap: true, RenderBold: true, HorizontalAlignment: Center);
+        Text: %tavernthyme.customUI.prefabMedium.details; 
+      }
+    }
+
+    Group {
+      LayoutMode: Middle;
+      Label {
+        Style: (...$C.@DefaultLabelStyle, Wrap: true, RenderBold: true, HorizontalAlignment: Center, TextColor: $C.@ColorGoldHighlight );
+        Text: %tavernthyme.customUI.prefabBuilder.warning; 
+      }
+    }
+    
+  }
+}

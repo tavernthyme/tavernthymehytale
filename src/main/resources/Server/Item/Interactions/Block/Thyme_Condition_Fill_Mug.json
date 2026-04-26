@@ -1,0 +1,19 @@
+{
+  "Type": "Charging",
+  "Failed": "Block_Secondary",
+  "Next": {
+    "1.25": {
+      "Type": "Replace",
+      "DefaultValue": {
+        "Interactions": [
+          "Thyme_Mug_Fill"
+        ]
+      },
+      "Var": "Fill"
+    }
+  },
+  "Effects": {
+    "WorldSoundEventId": "SFX_Health_Potion_High_Drink",
+    "LocalSoundEventId": "SFX_Health_Potion_High_Drink_Local"
+  }
+}

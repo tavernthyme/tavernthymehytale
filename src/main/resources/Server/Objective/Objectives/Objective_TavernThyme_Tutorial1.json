@@ -1,0 +1,54 @@
+{
+  "TaskSets": [
+    {
+      "Tasks": [
+        {
+          "Type": "UseBlock",
+          "BlockTagOrItemId": {
+            "ItemId": "PrefabTavernPlacement_Tier1"
+          }
+        },
+        {
+          "Type": "PlaceBlock",
+          "BlockTagOrItemId": {
+            "ItemId": "Basil_Chair"
+          },
+          "Count": 1
+        },
+        {
+          "Type": "PlaceBlock",
+          "BlockTagOrItemId": {
+            "ItemId": "Basil_Table"
+          },
+          "Count": 1
+        }
+      ]
+    },
+    {
+      "Type": "UseEntity",
+      "TaskId": "Merchant_Interact",
+      "Count": 1,
+      "Tasks": [
+        {
+          "Type": "UseEntity",
+          "TaskId": "Merchant_Interact",
+          "Count": 1
+        }
+      ]
+    }
+  ],
+  "Completions": [
+    {
+      "Type": "PlaySound",
+      "SoundId": "SFX_Sleep_Notification"
+    },
+    {
+      "Type": "GiveItems",
+      "DropList": "Drop_TavernThyme_Tutorial2"
+    },
+    {
+      "Type": "ShowDialog",
+      "DialogId": "TutorialDialog1"
+    }
+  ]
+}

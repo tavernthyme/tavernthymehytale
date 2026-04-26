@@ -1,0 +1,92 @@
+{
+  "TranslationProperties": {
+    "Name": "tavernthyme.items.thyme_thyme_stove.name",
+    "Description": "tavernthyme.items.thyme_thyme_stove.desc"
+  },
+  "Icon": "Icons/ItemsGenerated/Thyme_Stove.png",
+  "Categories": [
+    "Furniture.Benches"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/TavernItems/Thyme Stove/Thyme_Stove_Model.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/TavernItems/Thyme Stove/Thyme_Stove_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Bench_Cooking",
+    "VariantRotation": "NESW",
+    "Bench": {
+      "Type": "Crafting",
+      "Categories": [
+        {
+          "Id": "Prepared",
+          "Icon": "Icons/CraftingCategories/Cooking/Prepared.png",
+          "Name": "server.benchCategories.prepared"
+        }
+      ],
+      "LocalOpenSoundEventId": "SFX_Bench_Placeholder",
+      "LocalCloseSoundEventId": "SFX_Bench_Placeholder",
+      "CompletedSoundEventId": "SFX_Bench_Placeholder",
+      "Id": "ThymeCookingbench"
+    },
+    "BlockEntity": {
+      "Components": {
+        "BenchBlock": {}
+      }
+    },
+    "State": {
+      "Definitions": {
+        "CraftCompleted": {
+          "CustomModelAnimation": "Blocks/Benches/Cooking_Crafting.blockyanim",
+          "Looping": true
+        },
+        "CraftCompletedInstant": {
+          "CustomModelAnimation": "Blocks/Benches/Cooking_Crafting.blockyanim"
+        }
+      }
+    },
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Benches"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#5C583E",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "BlockSoundSetId": "Stone"
+  },
+  "PlayerAnimationsId": "Block",
+  "IconProperties": {
+    "Scale": 0.34,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      13,
+      -21
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Bench"
+    ]
+  },
+  "MaxStack": 1,
+  "ItemLevel": 6,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "Quality": "Thyme",
+  "Set": "Furniture_Tavern_Thyme"
+}

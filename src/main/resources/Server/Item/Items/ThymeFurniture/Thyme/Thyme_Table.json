@@ -1,0 +1,85 @@
+{
+  "TranslationProperties": {
+    "Name": "tavernthyme.items.thyme_thyme_table.name",
+    "Description": "tavernthyme.items.thyme_thyme_table.desc"
+  },
+  "PlayerAnimationsId": "Block",
+  "Categories": [
+    "Furniture.Furniture"
+  ],
+  "Set": "Furniture_Tavern_Thyme",
+  "Icon": "Icons/ItemsGenerated/Thyme_Table.png",
+  "IconProperties": {
+    "Scale": 0.4,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      -22,
+      -20
+    ]
+  },
+  "BlockType": {
+    "BlockParticleSetId": "Wood",
+    "CustomModel": "Blocks/Furniture/Thyme Set/Thyme_Table_Model_2.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Furniture/Thyme Set/Thyme_Table_Texture_2.png",
+        "Weight": 1
+      }
+    ],
+    "DrawType": "Model",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods"
+      }
+    },
+    "Group": "Wood",
+    "HitboxType": "Table",
+    "Material": "Solid",
+    "Opacity": "Transparent",
+    "ParticleColor": "#656f63",
+    "Supporting": {
+      "Up": [
+        {}
+      ]
+    },
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "BlockSoundSetId": "Wood",
+    "VariantRotation": "NESW",
+    "PlacementSettings": {
+      "BlockPreviewVisibility": "AlwaysVisible"
+    }
+  },
+  "Model": "Blocks/Furniture/Thyme Set/Thyme_Table_Model_2.blockymodel",
+  "Texture": "Blocks/Furniture/Thyme Set/Thyme_Table_Texture_2.png",
+  "ResourceTypes": [
+    {
+      "Id": "Fuel"
+    },
+    {
+      "Id": "Charcoal"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Furniture"
+    ],
+    "Family": [
+      "Tavern"
+    ]
+  },
+  "Scale": 0.6,
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "Quality": "Thyme",
+  "MaxStack": 1
+}

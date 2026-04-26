@@ -1,15 +1,15 @@
 {
-  "Title": "Tymothy Thyrelius",
+  "Title": "tavernthyme.barter.tavern_merchant.title",
   "Pages": [
     {
       "Content": [
-        "Label { Text: %tavern.tutorial0.page0.content0; Style: (Wrap: true); Padding: (Bottom: 20); }",
-        "Label { Text: %tavern.tutorial0.page0.content1; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
-        "Label { Text: %tavern.tutorial0.page0.content2; Style: (Wrap: true); Padding: (Bottom: 20); }"
+        "Label { Text: %tavernthyme.tutorial0.page0.content0; Style: (Wrap: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial0.page0.content1; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial0.page0.content2; Style: (Wrap: true); Padding: (Bottom: 20); }"
       ],
       "Elements": [
         {
-          "DisplayNameKey": "[ Sounds good! Where do we start? ]",
+          "DisplayNameKey": "tavernthyme.tutorial.begin",
           "Interactions": [
             {
               "Type": "GoToPage",
@@ -19,7 +19,7 @@
           "ElementPath": "Pages/DialogChoiceButton.ui"
         },
         {
-          "DisplayNameKey": "[ Maybe some other time. ]",
+          "DisplayNameKey": "tavernthyme.tutorial.later",
           "Interactions": [
             {
               "Type": "GoToPage",
@@ -32,15 +32,19 @@
     },
     {
       "Content": [
-        "Label { Text: %tavern.tutorial0.page1.content0; Style: (Wrap: true); Padding: (Bottom: 20); }"
+        "Label { Text: %tavernthyme.tutorial0.page1.content0; Style: (Wrap: true); Padding: (Bottom: 20); }"
       ],
       "Elements": [
         {
-          "DisplayNameKey": "[ Accept quest. ]",
+          "DisplayNameKey": "tavernthyme.tutorial.accept",
           "Interactions": [
             {
-              "Type": "StartObjective",
-              "Id": "Objective_TavernThyme_Tutorial_1"
+              "Type": "StartObjectiveLine",
+              "Id": "ObjectiveLine_TavernThyme_Tutorial"
+            },
+            {
+              "Type": "DropList",
+              "Id": "Drop_TavernThyme_Tutorial1"
             }
           ],
           "ElementPath": "Pages/DialogChoiceButton.ui"
@@ -49,14 +53,14 @@
     },
     {
       "Content": [
-        "Label { Text: %tavern.tutorial0.page2.content0; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
-        "Label { Text: %tavern.tutorial0.page2.content1; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
-        "Label { Text: %tavern.tutorial0.page2.content2; Style: (Wrap: true); Padding: (Bottom: 20); }",
-        "Label { Text: %tavern.tutorial0.page2.content3; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }"
+        "Label { Text: %tavernthyme.tutorial0.page2.content0; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial0.page2.content1; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial0.page2.content2; Style: (Wrap: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial0.page2.content3; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }"
       ],
       "Elements": [
         {
-          "DisplayNameKey": "[ Leave. ]",
+          "DisplayNameKey": "tavernthyme.tutorial.leave",
           "Interactions": [
             {
               "Type": "Close"
@@ -68,4 +72,3 @@
     }
   ]
 }
-

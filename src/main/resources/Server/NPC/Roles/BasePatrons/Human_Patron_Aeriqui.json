@@ -1,0 +1,10 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Tavern_Thyme_Patron",
+  "Modify": {
+    "Appearance": "Aeriqui_Patron",
+    "AttractiveItemSetParticles": "Want_Food_VeggieSkewer",
+    "AttractiveItemSet": [ "TT_Food_Veggie_Skewer" ]
+  },
+  "Parameters": { }
+}

@@ -4,7 +4,11 @@
   "Modify": {
     "Appearance": "Deni_Patron",
     "AttractiveItemSetParticles": "Want_Food_Juice",
-    "AttractiveItemSet": [ "*Deco_Tavern_Thyme_Tankard_State_Filled_Juice" ]
+    "AttractiveItemSet": [
+      "*Deco_Tavern_Thyme_Tankard_State_Filled_Juice"
+    ],
+    "orderSFX": "SFX_Patron_Female2_Greet",
+    "angerSFX": "SFX_Patron_Female2_Angry"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

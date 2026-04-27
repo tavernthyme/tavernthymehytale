@@ -13,6 +13,8 @@
     "AttractiveItemSet": [
       "*Deco_Tavern_Thyme_Tankard_State_Filled_Water"
     ],
+    "orderSFX": "SFX_Patron_Male2_Greet",
+    "angerSFX": "SFX_Patron_Male2_Angry",
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T2"
   },
   "Parameters": {}

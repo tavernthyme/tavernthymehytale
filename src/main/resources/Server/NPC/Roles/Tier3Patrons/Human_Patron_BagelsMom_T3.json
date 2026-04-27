@@ -12,6 +12,8 @@
     "AttractiveItemSet": [
       "TT_Food_Salad_Fruit"
     ],
+    "orderSFX": "SFX_Patron_Female2_Greet",
+    "angerSFX": "SFX_Patron_Female2_Angry",
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T3"
   },
   "Parameters": {}

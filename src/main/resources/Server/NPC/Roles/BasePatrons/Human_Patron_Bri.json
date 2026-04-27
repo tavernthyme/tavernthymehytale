@@ -4,7 +4,11 @@
   "Modify": {
     "Appearance": "Bri_Patron",
     "AttractiveItemSetParticles": "Want_Food_FruitSkewer",
-    "AttractiveItemSet": [ "TT_Food_Fruit_Skewer" ]
+    "AttractiveItemSet": [
+      "TT_Food_Fruit_Skewer"
+    ],
+    "orderSFX": "SFX_Patron_Female3_Greet",
+    "angerSFX": "SFX_Patron_Female3_Angry"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

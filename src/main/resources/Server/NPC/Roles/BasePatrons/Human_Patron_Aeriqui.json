@@ -4,7 +4,11 @@
   "Modify": {
     "Appearance": "Aeriqui_Patron",
     "AttractiveItemSetParticles": "Want_Food_VeggieSkewer",
-    "AttractiveItemSet": [ "TT_Food_Veggie_Skewer" ]
+    "AttractiveItemSet": [
+      "TT_Food_Veggie_Skewer"
+    ],
+    "orderSFX": "SFX_Patron_Female3_Greet",
+    "angerSFX": "SFX_Patron_Female3_Angry"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

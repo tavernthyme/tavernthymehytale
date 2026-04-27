@@ -4,7 +4,11 @@
   "Modify": {
     "Appearance": "Epsilon_Patron",
     "AttractiveItemSetParticles": "Want_Food_VeggieSkewer",
-    "AttractiveItemSet": [ "TT_Food_Veggie_Skewer" ]
+    "AttractiveItemSet": [
+      "TT_Food_Veggie_Skewer"
+    ],
+    "orderSFX": "SFX_Patron_Male1_Greet",
+    "angerSFX": "SFX_Patron_Male1_Angry"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

@@ -4,7 +4,11 @@
   "Modify": {
     "Appearance": "Markiplier_Patron",
     "AttractiveItemSetParticles": "Want_Food_FruitSalad",
-    "AttractiveItemSet": [ "TT_Food_Salad_Fruit" ]
+    "AttractiveItemSet": [
+      "TT_Food_Salad_Fruit"
+    ],
+    "orderSFX": "SFX_Patron_Male2_Greet",
+    "angerSFX": "SFX_Patron_Male2_Angry"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

@@ -52,6 +52,10 @@
               "Animation": "Wave"
             },
             {
+              "Type": "PlaySound",
+              "SoundEventId": "SFX_Merchant_Greet"
+            },
+            {
               "Type": "State",
               "State": "Watching"
             }

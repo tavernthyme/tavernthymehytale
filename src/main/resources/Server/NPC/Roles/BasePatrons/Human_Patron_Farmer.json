@@ -4,7 +4,11 @@
   "Modify": {
     "Appearance": "Farmer_Patron",
     "AttractiveItemSetParticles": "Want_Food_Water",
-    "AttractiveItemSet": [ "*Deco_Tavern_Thyme_Tankard_State_Filled_Water" ]
+    "AttractiveItemSet": [
+      "*Deco_Tavern_Thyme_Tankard_State_Filled_Water"
+    ],
+    "orderSFX": "SFX_Patron_Male2_Greet",
+    "angerSFX": "SFX_Patron_Male2_Angry"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

@@ -4,7 +4,11 @@
   "Modify": {
     "Appearance": "Mage4Hire_Patron",
     "AttractiveItemSetParticles": "Want_Food_ShroomSkewer",
-    "AttractiveItemSet": [ "TT_Food_Mushroom_Skewer" ]
+    "AttractiveItemSet": [
+      "TT_Food_Mushroom_Skewer"
+    ],
+    "orderSFX": "SFX_Patron_Male1_Greet",
+    "angerSFX": "SFX_Patron_Male1_Angry"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

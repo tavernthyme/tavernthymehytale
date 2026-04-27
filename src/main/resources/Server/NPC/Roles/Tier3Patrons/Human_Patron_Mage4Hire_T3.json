@@ -12,6 +12,8 @@
     "AttractiveItemSet": [
       "TT_Food_Mushroom_Skewer"
     ],
+    "orderSFX": "SFX_Patron_Male1_Greet",
+    "angerSFX": "SFX_Patron_Male1_Angry",
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T3"
   },
   "Parameters": {}

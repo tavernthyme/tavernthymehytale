@@ -4,7 +4,11 @@
   "Modify": {
     "Appearance": "Witchy_Patron",
     "AttractiveItemSetParticles": "Want_Food_Juice",
-    "AttractiveItemSet": [ "*Deco_Tavern_Thyme_Tankard_State_Filled_Juice" ]
+    "AttractiveItemSet": [
+      "*Deco_Tavern_Thyme_Tankard_State_Filled_Juice"
+    ],
+    "orderSFX": "SFX_Patron_Female1_Greet",
+    "angerSFX": "SFX_Patron_Female1_Angry"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

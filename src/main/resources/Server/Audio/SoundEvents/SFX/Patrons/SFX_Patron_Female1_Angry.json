@@ -2,7 +2,7 @@
   "Layers": [
     {
       "Files": [
-        "Sounds/NPC/TT_SFX_CaseyGreet.ogg"
+        "Sounds/NPC/TT_SFX_CaseyAngry.ogg"
       ],
       "RandomSettings": {
         "MinPitch": -1,
@@ -13,8 +13,9 @@
     }
   ],
   "MaxInstance": 2,
-  "Volume": 1,
+  "Volume": 6,
   "PreventSoundInterruption": true,
   "Parent": "SFX_Attn_Moderate",
-  "SpatialBlend": 0.752
+  "SpatialBlend": 0.752,
+  "Pitch": -1.344
 }

@@ -13,6 +13,8 @@
     "AttractiveItemSet": [
       "TT_Food_Meat_Skewer"
     ],
+    "orderSFX": "SFX_Patron_Female3_Greet",
+    "angerSFX": "SFX_Patron_Female3_Angry",
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T3"
   },
   "Parameters": {}

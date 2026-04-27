@@ -4,7 +4,11 @@
   "Modify": {
     "Appearance": "Sroasha_Patron",
     "AttractiveItemSetParticles": "Want_Food_ShroomSalad",
-    "AttractiveItemSet": [ "TT_Food_Salad_Mushroom" ]
+    "AttractiveItemSet": [
+      "TT_Food_Salad_Mushroom"
+    ],
+    "orderSFX": "SFX_Patron_Male2_Greet",
+    "angerSFX": "SFX_Patron_Male2_Angry"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

@@ -4,7 +4,11 @@
   "Modify": {
     "Appearance": "MountainMain_Patron",
     "AttractiveItemSetParticles": "Want_Food_Beer",
-    "AttractiveItemSet": [ "*Deco_Tavern_Thyme_Tankard_State_Filled_Beer" ]
+    "AttractiveItemSet": [
+      "*Deco_Tavern_Thyme_Tankard_State_Filled_Beer"
+    ],
+    "orderSFX": "SFX_Patron_Male2_Greet",
+    "angerSFX": "SFX_Patron_Male2_Angry"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

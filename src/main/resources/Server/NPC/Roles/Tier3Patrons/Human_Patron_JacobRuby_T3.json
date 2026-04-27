@@ -1,0 +1,20 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Tavern_Thyme_Patron",
+  "Modify": {
+    "Appearance": "JacobRuby_Patron",
+    "DropList": "Drop_Patron_High",
+    "patienceTimeRange": [
+      45,
+      55
+    ],
+    "AttractiveItemSetParticles": "Want_Food_ShroomSalad",
+    "AttractiveItemSet": [
+      "TT_Food_Salad_Mushroom"
+    ],
+    "orderSFX": "SFX_Patron_Male2_Greet",
+    "angerSFX": "SFX_Patron_Male2_Angry",
+    "desiredSeatingBlocks": "Tavern_Thyme_Seats_T3"
+  },
+  "Parameters": {}
+}

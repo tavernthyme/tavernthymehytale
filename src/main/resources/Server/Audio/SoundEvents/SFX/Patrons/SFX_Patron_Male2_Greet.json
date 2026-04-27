@@ -2,7 +2,7 @@
   "Layers": [
     {
       "Files": [
-        "Sounds/NPC/TT_SFX_RambamAngry.ogg"
+        "Sounds/NPC/TT_SFX_WillGreet.ogg"
       ],
       "RandomSettings": {
         "MinPitch": -1,
@@ -13,7 +13,7 @@
     }
   ],
   "MaxInstance": 2,
-  "Volume": 1,
+  "Volume": -1.88,
   "PreventSoundInterruption": true,
   "Parent": "SFX_Attn_Moderate",
   "SpatialBlend": 0.752

@@ -12,8 +12,8 @@
     "AttractiveItemSet": [
       "TT_Food_Salad_Mushroom"
     ],
-    "orderSFX": "SFX_Patron_Female1_Order",
-    "angerSFX": "SFX_Rat_Death",
+    "orderSFX": "SFX_Patron_Female1_Greet",
+    "angerSFX": "SFX_Patron_Female1_Angry",
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T3"
   },
   "Parameters": {}

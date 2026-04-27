@@ -1,0 +1,14 @@
+{
+  "Parent": "SFX_Attn_Moderate",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/TT_SFX_MerchantGreet.ogg"
+      ]
+    }
+  ],
+  "Volume": 3,
+  "PreventSoundInterruption": true,
+  "SpatialBlend": 0.75,
+  "MaxInstance": 1
+}

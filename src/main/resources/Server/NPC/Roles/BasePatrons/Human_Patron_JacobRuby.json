@@ -1,0 +1,14 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Tavern_Thyme_Patron",
+  "Modify": {
+    "Appearance": "JacobRuby_Patron",
+    "AttractiveItemSetParticles": "Want_Food_ShroomSalad",
+    "AttractiveItemSet": [
+      "TT_Food_Salad_Mushroom"
+    ],
+    "orderSFX": "SFX_Patron_Male2_Greet",
+    "angerSFX": "SFX_Patron_Male2_Angry"
+  },
+  "Parameters": {}
+}

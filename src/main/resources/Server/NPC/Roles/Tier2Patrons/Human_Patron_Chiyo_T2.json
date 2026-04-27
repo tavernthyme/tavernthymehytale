@@ -4,11 +4,18 @@
   "Modify": {
     "Appearance": "Chiyo_Patron",
     "DropList": "Drop_Patron",
-    "patienceTimeRange": [ 50, 65 ],
+    "patienceTimeRange": [
+      50,
+      65
+    ],
     "WalkSpeed": 1.4,
     "AttractiveItemSetParticles": "Want_Food_MeatSkewer",
-    "AttractiveItemSet": [ "TT_Food_Meat_Skewer" ],
+    "AttractiveItemSet": [
+      "TT_Food_Meat_Skewer"
+    ],
+    "orderSFX": "SFX_Patron_Female3_Greet",
+    "angerSFX": "SFX_Patron_Female3_Angry",
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T2"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

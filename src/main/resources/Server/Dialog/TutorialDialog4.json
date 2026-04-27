@@ -3,19 +3,39 @@
   "Pages": [
     {
       "Content": [
-        "Label { Text: %tavernthyme.tutorial4.page0.content0; Style: (Wrap: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial4.page0.content0; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
         "Label { Text: %tavernthyme.tutorial4.page0.content1; Style: (Wrap: true); Padding: (Bottom: 20); }",
-        "Label { Text: %tavernthyme.tutorial4.page0.content2; Style: (Wrap: true); Padding: (Bottom: 20); }"
+        "Label { Text: %tavernthyme.tutorial4.page0.content2; Style: (Wrap: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial4.page0.content3; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }"
+      ],
+      "Elements": [
+        {
+          "DisplayNameKey": "tavernthyme.tutorial.next",
+          "ElementPath": "Pages/DialogChoiceButton.ui",
+          "Interactions": [
+            {
+              "Type": "GoToPage",
+              "Index": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Content": [
+        "Label { Text: %tavernthyme.tutorial4.page1.content0; Style: (Wrap: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial4.page1.content1; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial4.page1.content2; Style: (Wrap: true); Padding: (Bottom: 20); }"
       ],
       "Elements": [
         {
           "DisplayNameKey": "tavernthyme.tutorial.thankyou",
+          "ElementPath": "Pages/DialogChoiceButton.ui",
           "Interactions": [
             {
               "Type": "Close"
             }
-          ],
-          "ElementPath": "Pages/DialogChoiceButton.ui"
+          ]
         }
       ]
     }

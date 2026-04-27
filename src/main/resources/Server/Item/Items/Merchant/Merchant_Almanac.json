@@ -56,50 +56,59 @@
               }
             },
             "0.8": {
-              "Type": "RunOnBlockTypes",
-              "BlockSets": [
-                "Tavern_Scarecrow"
-              ],
-              "MaxCount": 1,
-              "Range": 5,
-              "Interactions": {
-                "Interactions": [
-                  {
-                    "Type": "Serial",
+              "Type": "Serial",
+              "Interactions": [
+                {
+                  "Type": "DespawnAllNPCsWithRoleName",
+                  "NPC Role Name": "Tavern_Merchant"
+                },
+                {
+                  "Type": "RunOnBlockTypes",
+                  "BlockSets": [
+                    "Tavern_Scarecrow"
+                  ],
+                  "MaxCount": 1,
+                  "Range": 5,
+                  "Interactions": {
                     "Interactions": [
                       {
-                        "Type": "SpawnNPC",
-                        "WeightedEntityIds": [
+                        "Type": "Serial",
+                        "Interactions": [
                           {
-                            "Id": "Tavern_Merchant",
-                            "Weight": 50
+                            "Type": "SpawnNPC",
+                            "WeightedEntityIds": [
+                              {
+                                "Id": "Tavern_Merchant",
+                                "Weight": 50
+                              }
+                            ]
+                          },
+                          {
+                            "Type": "BreakBlock",
+                            "Harvest": true,
+                            "Effects": {
+                              "WorldSoundEventId": "SFX_Wood_Break",
+                              "LocalSoundEventId": "SFX_Wood_Break"
+                            }
                           }
                         ]
-                      },
-                      {
-                        "Type": "DestroyBlock"
-                      },
-                      {
-                        "Type": "ModifyInventory",
-                        "AdjustHeldItemQuantity": -1,
-                        "RequiredGameMode": "Adventure"
                       }
                     ]
+                  },
+                  "Next": {
+                    "Type": "Simple",
+                    "Effects": {
+                      "ItemAnimationId": "CastHurlCharged"
+                    }
+                  },
+                  "Failed": {
+                    "Type": "Simple",
+                    "Effects": {
+                      "ItemAnimationId": "Interact"
+                    }
                   }
-                ]
-              },
-              "Next": {
-                "Type": "Simple",
-                "Effects": {
-                  "ItemAnimationId": "CastHurlCharged"
                 }
-              },
-              "Failed": {
-                "Type": "Simple",
-                "Effects": {
-                  "ItemAnimationId": "Interact"
-                }
-              }
+              ]
             }
           },
           "Failed": {
@@ -131,50 +140,59 @@
               }
             },
             "0.8": {
-              "Type": "RunOnBlockTypes",
-              "BlockSets": [
-                "Tavern_Scarecrow"
-              ],
-              "MaxCount": 1,
-              "Range": 5,
-              "Interactions": {
-                "Interactions": [
-                  {
-                    "Type": "Serial",
+              "Type": "Serial",
+              "Interactions": [
+                {
+                  "Type": "DespawnAllNPCsWithRoleName",
+                  "NPC Role Name": "Tavern_Merchant"
+                },
+                {
+                  "Type": "RunOnBlockTypes",
+                  "BlockSets": [
+                    "Tavern_Scarecrow"
+                  ],
+                  "MaxCount": 1,
+                  "Range": 5,
+                  "Interactions": {
                     "Interactions": [
                       {
-                        "Type": "SpawnNPC",
-                        "WeightedEntityIds": [
+                        "Type": "Serial",
+                        "Interactions": [
                           {
-                            "Id": "Tavern_Merchant",
-                            "Weight": 50
+                            "Type": "SpawnNPC",
+                            "WeightedEntityIds": [
+                              {
+                                "Id": "Tavern_Merchant",
+                                "Weight": 50
+                              }
+                            ]
+                          },
+                          {
+                            "Type": "BreakBlock",
+                            "Harvest": true,
+                            "Effects": {
+                              "WorldSoundEventId": "SFX_Wood_Break",
+                              "LocalSoundEventId": "SFX_Wood_Break"
+                            }
                           }
                         ]
-                      },
-                      {
-                        "Type": "DestroyBlock"
-                      },
-                      {
-                        "Type": "ModifyInventory",
-                        "AdjustHeldItemQuantity": -1,
-                        "RequiredGameMode": "Adventure"
                       }
                     ]
+                  },
+                  "Next": {
+                    "Type": "Simple",
+                    "Effects": {
+                      "ItemAnimationId": "CastHurlCharged"
+                    }
+                  },
+                  "Failed": {
+                    "Type": "Simple",
+                    "Effects": {
+                      "ItemAnimationId": "Interact"
+                    }
                   }
-                ]
-              },
-              "Next": {
-                "Type": "Simple",
-                "Effects": {
-                  "ItemAnimationId": "CastHurlCharged"
                 }
-              },
-              "Failed": {
-                "Type": "Simple",
-                "Effects": {
-                  "ItemAnimationId": "Interact"
-                }
-              }
+              ]
             }
           },
           "Failed": {
@@ -189,7 +207,7 @@
   },
   "Weapon": {},
   "Recipe": {
-    "TimeSeconds": 5,
+    "TimeSeconds": 3,
     "Input": [
       {
         "Quantity": 20,
@@ -210,12 +228,13 @@
     ],
     "BenchRequirement": [
       {
-        "Id": "Arcanebench",
         "Type": "Crafting",
+        "Id": "Farmingbench",
         "Categories": [
-          "Arcane_Misc"
+          "Farming"
         ]
       }
     ]
-  }
+  },
+  "Set": "TT_Merchant_Spawn"
 }

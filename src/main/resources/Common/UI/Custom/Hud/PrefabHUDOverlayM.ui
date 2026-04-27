@@ -36,7 +36,7 @@ $C.@DecoratedContainer {
 
     Group {
       LayoutMode: Left;
-      Anchor: (Top: 10, Bottom: 10);
+      Anchor: (Top: 5, Bottom: 5); 
     }
 
     Group {
@@ -48,14 +48,14 @@ $C.@DecoratedContainer {
 
     Group {
       LayoutMode: Left;
-      Anchor: (Top: 10, Bottom: 10);
+      Anchor: (Top: 5, Bottom: 5);
     }
 
     $C.@PanelSeparatorFancy {}
 
     Group {
       LayoutMode: Left;
-      Anchor: (Top: 10, Bottom: 10);
+      Anchor: (Top: 5, Bottom: 5);
     }
 
     Group {
@@ -84,6 +84,14 @@ $C.@DecoratedContainer {
       Label {
         Style: (...$C.@DefaultLabelStyle, Wrap: true, RenderBold: true, HorizontalAlignment: Center, TextColor: $C.@ColorGoldHighlight );
         Text: %tavernthyme.customUI.prefabBuilder.warning; 
+      }
+    }
+
+    Group {
+      LayoutMode: Middle;
+      Label {
+        Style: (...$C.@DefaultLabelStyle, Wrap: true, RenderBold: true, HorizontalAlignment: Center, TextColor: $C.@ColorGoldHighlight );
+        Text: %tavernthyme.customUI.prefabBuilder.warning2; 
       }
     }
     

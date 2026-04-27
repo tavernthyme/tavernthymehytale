@@ -37,9 +37,11 @@ import java.util.concurrent.atomic.AtomicBoolean;
 public final class PatronSpawnSystem {
 
     // set the interval at which this tick loop executes
-    private static final long TICK_INTERVAL_MS = 10000; //10 seconds
+    private static final long TICK_INTERVAL_MS_T1 = 25000; //25 seconds
+    private static final long TICK_INTERVAL_MS_T2 = 22000; //22 seconds
+    private static final long TICK_INTERVAL_MS_T3 = 20000; //20 seconds
     private static final long TICK_DELAY_MS = 1000; //5 seconds
-    private static final long TICK_MAX_MS = 300000; //5 minutes
+    private static final long TICK_MAX_MS = 180000; //3 minutes
 
     // setup some scheduler props
     private static ScheduledExecutorService scheduler;
@@ -67,6 +69,7 @@ public final class PatronSpawnSystem {
         }
 
         // schedule a repeating task
+        long waitTime = getTickIntervalForTier( signTier );
         future = scheduler.scheduleAtFixedRate(() -> {
             long start = System.nanoTime();
 
@@ -85,21 +88,21 @@ public final class PatronSpawnSystem {
 
                         switch ( signTier ){
                             case "*Tavern_Thyme_Sign_Tier1_State_Definitions_On":
-                                int random1 = ThreadLocalRandom.current().nextInt(1, 3);
+                                int random1 = ThreadLocalRandom.current().nextInt(1, 2);
                                 for (int i = 1; i <= random1; i++) {
                                     spawnPatronOfTier( blockOrigin, signTier, world );
                                 }
                                 break;
 
                             case "*Tavern_Thyme_Sign_Tier2_State_Definitions_On":
-                                int random2 = ThreadLocalRandom.current().nextInt(1, 4);
+                                int random2 = ThreadLocalRandom.current().nextInt(1, 3);
                                 for (int i = 1; i <= random2; i++) {
                                     spawnPatronOfTier( blockOrigin, signTier, world );
                                 }
                                 break;
 
                             case "*Tavern_Thyme_Sign_Tier3_State_Definitions_On":
-                                int random3 = ThreadLocalRandom.current().nextInt(1, 5);
+                                int random3 = ThreadLocalRandom.current().nextInt(1, 4);
                                 for (int i = 1; i <= random3; i++) {
                                     spawnPatronOfTier( blockOrigin, signTier, world );
                                 }
@@ -117,12 +120,12 @@ public final class PatronSpawnSystem {
             long elapsed = System.nanoTime() - start;
 
             // Optional: log slow ticks
-            if (elapsed > TimeUnit.MILLISECONDS.toNanos(TICK_INTERVAL_MS)) {
+            if (elapsed > TimeUnit.MILLISECONDS.toNanos(waitTime)) {
                 System.err.println("Tick overran interval: " +
                         TimeUnit.NANOSECONDS.toMillis(elapsed) + "ms");
             }
 
-        }, TICK_DELAY_MS, TICK_INTERVAL_MS, TimeUnit.MILLISECONDS);
+        }, TICK_DELAY_MS, waitTime, TimeUnit.MILLISECONDS);
     }
 
     public static void stop() {
@@ -235,6 +238,24 @@ public final class PatronSpawnSystem {
         } catch (Exception e) {
             System.err.println(e.getMessage());
         }
+    }
+
+    private static long getTickIntervalForTier( String signTier ){
+        long waitTime = TICK_INTERVAL_MS_T1;
+        switch ( signTier ){
+            case "*Tavern_Thyme_Sign_Tier1_State_Definitions_On":
+                //Already Assigned as Default
+                break;
+
+            case "*Tavern_Thyme_Sign_Tier2_State_Definitions_On":
+                waitTime = TICK_INTERVAL_MS_T2;
+                break;
+
+            case "*Tavern_Thyme_Sign_Tier3_State_Definitions_On":
+                waitTime = TICK_INTERVAL_MS_T3;
+                break;
+        }
+        return waitTime;
     }
 
     private static String patronRefOfTier(String signTier, World world){

@@ -5,7 +5,26 @@
       "Content": [
         "Label { Text: %tavernthyme.tutorial3.page0.content0; Style: (Wrap: true); Padding: (Bottom: 20); }",
         "Label { Text: %tavernthyme.tutorial3.page0.content1; Style: (Wrap: true); Padding: (Bottom: 20); }",
-        "Label { Text: %tavernthyme.tutorial3.page0.content2; Style: (Wrap: true); Padding: (Bottom: 20); }"
+        "Label { Text: %tavernthyme.tutorial3.page0.content2; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }"
+      ],
+      "Elements": [
+        {
+          "DisplayNameKey": "tavernthyme.tutorial.next",
+          "Interactions": [
+            {
+              "Type": "GoToPage",
+              "Index": 1
+            }
+          ],
+          "ElementPath": "Pages/DialogChoiceButton.ui"
+        }
+      ]
+    },
+    {
+      "Content": [
+        "Label { Text: %tavernthyme.tutorial3.page1.content0; Style: (Wrap: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial3.page1.content1; Style: (Wrap: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial3.page1.content2; Style: (Wrap: true); Padding: (Bottom: 20); }"
       ],
       "Elements": [
         {

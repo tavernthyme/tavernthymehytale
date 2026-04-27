@@ -3,8 +3,11 @@
   "Reference": "Template_Tavern_Thyme_Patron",
   "Modify": {
     "Appearance": "CatGirl_Patron",
+    "DropList": "Drop_Patron_Low_Tankard",
     "AttractiveItemSetParticles": "Want_Food_Water",
-    "AttractiveItemSet": [ "*Deco_Tavern_Thyme_Tankard_State_Filled_Water" ]
+    "AttractiveItemSet": [
+      "*Deco_Tavern_Thyme_Tankard_State_Filled_Water"
+    ]
   },
-  "Parameters": { }
+  "Parameters": {}
 }

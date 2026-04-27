@@ -4,7 +4,7 @@
   "Modify": {
     "Appearance": "Bri_Patron",
     "DropList": "Drop_Patron",
-    "patienceTimeRange": [ 45, 60 ],
+    "patienceTimeRange": [ 50, 65 ],
     "AttractiveItemSetParticles": "Want_Food_FruitSkewer",
     "AttractiveItemSet": [ "TT_Food_Fruit_Skewer" ],
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T2"

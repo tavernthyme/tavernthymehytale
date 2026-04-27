@@ -5,6 +5,14 @@
       {
         "Type": "Single",
         "Item": {
+          "ItemId": "Basil_Stool",
+          "QuantityMin": 1,
+          "QuantityMax": 1
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
           "ItemId": "Thyme_Stove",
           "QuantityMin": 1,
           "QuantityMax": 1
@@ -13,9 +21,9 @@
       {
         "Type": "Single",
         "Item": {
-          "ItemId": "Basil_Chair",
-          "QuantityMin": 3,
-          "QuantityMax": 3
+          "ItemId": "Thyme_Essence",
+          "QuantityMin": 5,
+          "QuantityMax": 5
         }
       }
     ]

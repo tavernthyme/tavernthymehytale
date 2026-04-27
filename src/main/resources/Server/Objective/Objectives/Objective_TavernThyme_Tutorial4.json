@@ -21,7 +21,7 @@
       "Tasks": [
         {
           "Type": "Gather",
-          "Count": 25,
+          "Count": 5,
           "BlockTagOrItemId": {
             "ItemId": "Thyme_Coins"
           }
@@ -30,6 +30,12 @@
     },
     {
       "Tasks": [
+        {
+          "Type": "UseBlock",
+          "BlockTagOrItemId": {
+            "ItemId": "Tavern_Thyme_Sign_Tier1"
+          }
+        },
         {
           "Type": "UseEntity",
           "TaskId": "Merchant_Interact",

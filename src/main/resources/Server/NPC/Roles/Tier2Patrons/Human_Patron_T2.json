@@ -3,15 +3,15 @@
   "Reference": "Template_Tavern_Thyme_Patron",
   "Modify": {
     "Appearance": "Default_Patron",
-    "DropList": "Drop_Patron",
+    "DropList": "Drop_Patron_Tankard",
     "patienceTimeRange": [
-      45,
-      60
+      50,
+      65
     ],
     "WalkSpeed": 1.5,
-    "AttractiveItemSetParticles": "Want_Food_Carrot",
+    "AttractiveItemSetParticles": "Want_Food_Water",
     "AttractiveItemSet": [
-      "Plant_Crop_Carrot_Item"
+      "*Deco_Tavern_Thyme_Tankard_State_Filled_Water"
     ],
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T2"
   },

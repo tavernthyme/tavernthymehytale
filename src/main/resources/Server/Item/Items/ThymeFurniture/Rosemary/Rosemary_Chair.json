@@ -55,7 +55,10 @@
       "Use": "Block_Seat"
     },
     "VariantRotation": "NESW",
-    "BlockSoundSetId": "Wood"
+    "BlockSoundSetId": "Wood",
+    "PlacementSettings": {
+      "BlockPreviewVisibility": "AlwaysVisible"
+    }
   },
   "Texture": "Blocks/Furniture/Rosemary Set/Rosemary_Chair_Texture.png",
   "ResourceTypes": [
@@ -89,5 +92,5 @@
     ]
   },
   "Quality": "Thyme",
-  "MaxStack": 1
+  "MaxStack": 5
 }

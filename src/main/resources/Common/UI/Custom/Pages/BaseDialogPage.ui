@@ -5,7 +5,7 @@ Group {
 
   $C.@DecoratedContainer {
     @CloseButton = false;
-    Anchor: (Width: 600, Height: 400);
+    Anchor: (Width: 600, Height: 455);
 
     #Title {
       $C.@Title #DialogTitle {
@@ -20,8 +20,8 @@ Group {
         Anchor: (Full: 0);
         LayoutMode: Full;
         Group #DialogContent {
-          Anchor: (Height: 300, Top: 0);
-          Padding: (Bottom: 20);
+          Anchor: (Height: 350, Top: 0);
+          Padding: (Bottom: 5);
           LayoutMode: TopScrolling;
           ScrollbarStyle: $C.@DefaultScrollbarStyle;
         }

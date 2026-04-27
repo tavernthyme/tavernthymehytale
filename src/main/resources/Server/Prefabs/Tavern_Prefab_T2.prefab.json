@@ -8297,15 +8297,13 @@
       "x": -7,
       "y": 2,
       "z": -1,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": -7,
       "y": 3,
       "z": -1,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": -7,
@@ -8526,15 +8524,13 @@
       "x": -7,
       "y": 2,
       "z": 2,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": -7,
       "y": 3,
       "z": 2,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": -7,
@@ -12807,15 +12803,13 @@
       "x": -4,
       "y": 2,
       "z": -4,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": -4,
       "y": 3,
       "z": -4,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": -4,
@@ -12954,8 +12948,7 @@
       "x": -4,
       "y": 1,
       "z": -2,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -4,
@@ -13189,8 +13182,7 @@
       "x": -4,
       "y": 1,
       "z": 1,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -4,
@@ -13501,15 +13493,13 @@
       "x": -4,
       "y": 2,
       "z": 5,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": -4,
       "y": 3,
       "z": 5,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": -4,
@@ -14379,15 +14369,13 @@
       "x": -3,
       "y": 2,
       "z": -4,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": -3,
       "y": 3,
       "z": -4,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": -3,
@@ -15136,8 +15124,7 @@
       "x": -3,
       "y": 1,
       "z": 6,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -3,
@@ -15648,8 +15635,7 @@
       "x": -2,
       "y": 1,
       "z": -8,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -2,
@@ -15813,8 +15799,7 @@
       "x": -2,
       "y": 4,
       "z": -6,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -2,
@@ -15826,8 +15811,7 @@
       "x": -2,
       "y": 6,
       "z": -6,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -2,
@@ -15964,8 +15948,7 @@
       "x": -2,
       "y": 4,
       "z": -4,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -2,
@@ -16310,8 +16293,7 @@
       "x": -2,
       "y": 9,
       "z": 0,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -2,
@@ -16655,8 +16637,7 @@
       "x": -2,
       "y": 3,
       "z": 5,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": -2,
@@ -16674,8 +16655,7 @@
       "x": -2,
       "y": 6,
       "z": 5,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -2,
@@ -16792,8 +16772,7 @@
       "x": -2,
       "y": 1,
       "z": 7,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -2,
@@ -17243,8 +17222,7 @@
       "x": -1,
       "y": 3,
       "z": -8,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -1,
@@ -17420,8 +17398,7 @@
       "x": -1,
       "y": 8,
       "z": -6,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -1,
@@ -17951,8 +17928,7 @@
       "x": -1,
       "y": 6,
       "z": 1,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -1,
@@ -17964,8 +17940,7 @@
       "x": -1,
       "y": 8,
       "z": 1,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": -1,
@@ -18829,8 +18804,7 @@
       "x": 0,
       "y": 3,
       "z": -8,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 0,
@@ -19012,8 +18986,7 @@
       "x": 0,
       "y": 9,
       "z": -6,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 0,
@@ -19124,15 +19097,13 @@
       "x": 0,
       "y": 3,
       "z": -4,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 0,
       "y": 4,
       "z": -4,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 0,
@@ -19615,8 +19586,7 @@
       "x": 0,
       "y": 6,
       "z": 2,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 0,
@@ -19824,15 +19794,13 @@
       "x": 0,
       "y": 2,
       "z": 5,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": 0,
       "y": 3,
       "z": 5,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": 0,
@@ -20417,8 +20385,7 @@
       "x": 1,
       "y": 3,
       "z": -8,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 1,
@@ -20600,8 +20567,7 @@
       "x": 1,
       "y": 9,
       "z": -6,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 1,
@@ -22012,8 +21978,7 @@
       "x": 2,
       "y": 3,
       "z": -8,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 2,
@@ -22189,8 +22154,7 @@
       "x": 2,
       "y": 8,
       "z": -6,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 2,
@@ -22739,8 +22703,7 @@
       "x": 2,
       "y": 8,
       "z": 1,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 2,
@@ -23596,8 +23559,7 @@
       "x": 3,
       "y": 1,
       "z": -8,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 3,
@@ -23761,8 +23723,7 @@
       "x": 3,
       "y": 4,
       "z": -6,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 3,
@@ -23774,8 +23735,7 @@
       "x": 3,
       "y": 6,
       "z": -6,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 3,
@@ -23912,8 +23872,7 @@
       "x": 3,
       "y": 4,
       "z": -4,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 3,
@@ -24261,8 +24220,7 @@
       "x": 3,
       "y": 9,
       "z": 0,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 3,
@@ -24628,8 +24586,7 @@
       "x": 3,
       "y": 6,
       "z": 5,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 3,
@@ -24746,8 +24703,7 @@
       "x": 3,
       "y": 1,
       "z": 7,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 3,
@@ -25490,8 +25446,7 @@
       "x": 4,
       "y": 3,
       "z": -4,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": 4,
@@ -26241,8 +26196,7 @@
       "x": 4,
       "y": 1,
       "z": 6,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 4,
@@ -26898,8 +26852,7 @@
       "x": 5,
       "y": 1,
       "z": -6,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 5,
@@ -27054,16 +27007,13 @@
       "x": 5,
       "y": 2,
       "z": -4,
-      "name": "Barrier",
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": 5,
       "y": 3,
       "z": -4,
-      "name": "Barrier",
-      "support": 15,
-      "rotation": 3
+      "name": "Empty"
     },
     {
       "x": 5,
@@ -27213,8 +27163,7 @@
       "x": 5,
       "y": 3,
       "z": -2,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 5,
@@ -27281,8 +27230,7 @@
       "x": 5,
       "y": 1,
       "z": -1,
-      "name": "Empty",
-      "support": 15
+      "name": "Empty"
     },
     {
       "x": 5,

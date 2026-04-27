@@ -61,8 +61,7 @@
                     "Type": "Serial",
                     "Interactions": [
                       {
-                        "Type": "BreakBlock",
-                        "UseLatestTarget": true
+                        "Type": "DestroyBlock"
                       },
                       {
                         "Type": "SpawnPrefab",

@@ -3,6 +3,7 @@
   "Reference": "Template_Tavern_Thyme_Patron",
   "Modify": {
     "Appearance": "Default_Patron",
+    "DropList": "Drop_Patron_Low_Tankard",
     "WalkSpeed": 1.5,
     "AttractiveItemSetParticles": "Want_Food_Water",
     "AttractiveItemSet": [

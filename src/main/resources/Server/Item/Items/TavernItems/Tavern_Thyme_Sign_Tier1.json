@@ -107,7 +107,7 @@
         }
       }
     },
-    "InteractionHint": "tavernthyme.interaction.tavern_sign.close",
+    "InteractionHint": "tavernthyme.interaction.tavern_sign.open",
     "CustomModelScale": 0.8,
     "VariantRotation": "NESW",
     "BlockSoundSetId": "Wood",

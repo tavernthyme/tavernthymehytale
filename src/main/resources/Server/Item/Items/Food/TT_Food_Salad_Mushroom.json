@@ -8,7 +8,7 @@
     "Secondary": "Root_Secondary_Consume_Food_T2"
   },
   "Quality": "Thyme",
-  "Icon": "Icons/ItemsGenerated/Food_Salad_Mushroom.png",
+  "Icon": "Icons/ItemsGenerated/TT_Food_Salad_Mushroom.png",
   "BlockType": {
     "Material": "Empty",
     "DrawType": "Model",
@@ -85,5 +85,17 @@
   "Set": "Tavern_Thyme_Food",
   "Tags": {
     "ThymeFood": []
+  },
+  "IconProperties": {
+    "Scale": 0.8,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0.7,
+      -6
+    ]
   }
 }

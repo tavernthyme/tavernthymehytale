@@ -1,10 +1,22 @@
 {
   "Container": {
-    "Type": "Single",
-    "Item": {
-      "ItemId": "Thyme_Coins",
-      "QuantityMin": 10,
-      "QuantityMax": 12
-    }
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Thyme_Coins",
+          "QuantityMin": 10,
+          "QuantityMax": 12
+        }
+      },
+      {
+        "Type": "Single",
+        "Weight": 50,
+        "Item": {
+          "ItemId": "Thyme_Essence"
+        }
+      }
+    ]
   }
 }

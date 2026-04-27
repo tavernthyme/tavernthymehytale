@@ -4,12 +4,17 @@
   "Modify": {
     "Appearance": "Caseroos_Patron",
     "DropList": "Drop_Patron_High",
-    "patienceTimeRange": [ 30, 45 ],
+    "patienceTimeRange": [
+      45,
+      55
+    ],
     "AttractiveItemSetParticles": "Want_Food_ShroomSalad",
-    "AttractiveItemSet": [ "Food_Salad_Mushroom" ],
+    "AttractiveItemSet": [
+      "TT_Food_Salad_Mushroom"
+    ],
     "orderSFX": "SFX_Patron_Female1_Order",
     "angerSFX": "SFX_Rat_Death",
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T3"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

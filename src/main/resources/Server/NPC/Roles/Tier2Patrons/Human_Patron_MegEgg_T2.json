@@ -4,7 +4,7 @@
   "Modify": {
     "Appearance": "MegEgg_Patron",
     "DropList": "Drop_Patron",
-    "patienceTimeRange": [ 45, 60 ],
+    "patienceTimeRange": [ 50, 65 ],
     "AttractiveItemSetParticles": "Want_Food_MeatSkewer",
     "AttractiveItemSet": [ "TT_Food_Meat_Skewer" ],
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T2"

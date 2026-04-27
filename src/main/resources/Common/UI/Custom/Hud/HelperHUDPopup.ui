@@ -1,91 +1,148 @@
 $C = "../Common.ui";
+$InGame = "../Common.ui";
 
 @ContainerHeight = 730;
-@MaterialSlotSize = 46;
+@MaterialSlotSize = 46; 
 
-$C.@DecoratedContainer {
+$C.@DecoratedContainer { 
   Anchor: (Right: 50, Top: 225, Width: 450, Bottom: 225);
 
   #Title {
     Group {
       LayoutMode: Middle;
       $C.@Title {
-        @Text = %tavernthyme.customUI.prefabBuilder.title;
+        @Text = %tavernthyme.customUI.helpfulinfo.title;
       }
     } 
   }
 
   #Content {
     Group {
-      LayoutMode: Left;
-      Anchor: (Top: 10, Bottom: 10);
-    }
-
-    Group #Artwork {
-        LayoutMode: Right;
-        Background: (TexturePath: "../Images/Taverns/Tavern_Tier_1.png");
-        Anchor: (Width: 400, Height: 250); 
-    }
-
-    Group {
-      LayoutMode: Left;
-      Anchor: (Top: 10, Bottom: 10);
-    }
-
-    $C.@PanelSeparatorFancy {}
-
-    Group {
-      LayoutMode: Left;
-      Anchor: (Top: 10, Bottom: 10);
-    }
-
-    Group {
       LayoutMode: Middle;
       $C.@Title {
-        @Text = %tavernthyme.customUI.prefabSmall.title;
+        @Text = %tavernthyme.customUI.helpfulinfo.title1;
       }
     }
 
     Group {
       LayoutMode: Left;
-      Anchor: (Top: 10, Bottom: 10);
-    }
-
-    $C.@PanelSeparatorFancy {}
-
-    Group {
-      LayoutMode: Left;
-      Anchor: (Top: 10, Bottom: 10);
+      Anchor: (Top: 5, Bottom: 5);
     }
 
     Group {
       LayoutMode: Middle;
       Label {
         Style: (...$C.@DefaultLabelStyle, Wrap: true, HorizontalAlignment: Center);
-        Text: %tavernthyme.customUI.prefabBuilder.bodytext;
+        Text: %tavernthyme.customUI.helpfulinfo.body1;
+      }
+    }
+
+    $C.@PanelSeparatorFancy {}
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 5, Bottom: 5);
+    }
+
+    Group {
+      LayoutMode: Middle;
+      $C.@Title {
+        @Text = %tavernthyme.customUI.helpfulinfo.title2;
       }
     }
 
     Group {
       LayoutMode: Left;
-      Anchor: (Top: 10, Bottom: 10);
+      Anchor: (Top: 5, Bottom: 5);
     }
 
     Group {
       LayoutMode: Middle;
       Label {
-        Style: (...$C.@DefaultLabelStyle, Wrap: true, RenderBold: true, HorizontalAlignment: Center);
-        Text: %tavernthyme.customUI.prefabSmall.details; 
+        Style: (...$C.@DefaultLabelStyle, Wrap: true, HorizontalAlignment: Center);
+        Text: %tavernthyme.customUI.helpfulinfo.body2;
       }
+    }
+
+    $C.@PanelSeparatorFancy {}
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 5, Bottom: 5);
+    }
+
+    Group {
+      LayoutMode: Middle;
+      $C.@Title {
+        @Text = %tavernthyme.customUI.helpfulinfo.title3;
+      }
+    }
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 5, Bottom: 5);
     }
 
     Group {
       LayoutMode: Middle;
       Label {
-        Style: (...$C.@DefaultLabelStyle, Wrap: true, RenderBold: true, HorizontalAlignment: Center, TextColor: $C.@ColorGoldHighlight );
-        Text: %tavernthyme.customUI.prefabBuilder.warning; 
+        Style: (...$C.@DefaultLabelStyle, Wrap: true, HorizontalAlignment: Center);
+        Text: %tavernthyme.customUI.helpfulinfo.body3;
       }
     }
-    
+
+    $C.@PanelSeparatorFancy {}
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 5, Bottom: 5);
+    }
+
+    Group {
+      LayoutMode: Middle;
+      $C.@Title {
+        @Text = %tavernthyme.customUI.helpfulinfo.title4;
+      }
+    }
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 5, Bottom: 5);
+    }
+
+    Group {
+      LayoutMode: Middle;
+      Label {
+        Style: (...$C.@DefaultLabelStyle, Wrap: true, HorizontalAlignment: Center);
+        Text: %tavernthyme.customUI.helpfulinfo.body4;
+      }
+    }
+
+    $C.@PanelSeparatorFancy {}
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 5, Bottom: 5);
+    }
+
+        Group {
+      LayoutMode: Middle;
+      $C.@Title {
+        @Text = %tavernthyme.customUI.helpfulinfo.title5;
+      }
+    }
+
+    Group {
+      LayoutMode: Left;
+      Anchor: (Top: 5, Bottom: 5);
+    }
+
+    Group {
+      LayoutMode: Middle;
+      Label {
+        Style: (...$C.@DefaultLabelStyle, Wrap: true, HorizontalAlignment: Center);
+        Text: %tavernthyme.customUI.helpfulinfo.body5;
+      }
+    }  
   }
 }

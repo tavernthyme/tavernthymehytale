@@ -4,7 +4,7 @@
   "Modify": {
     "Appearance": "Chiyo_Patron",
     "DropList": "Drop_Patron",
-    "patienceTimeRange": [ 45, 60 ],
+    "patienceTimeRange": [ 50, 65 ],
     "WalkSpeed": 1.4,
     "AttractiveItemSetParticles": "Want_Food_MeatSkewer",
     "AttractiveItemSet": [ "TT_Food_Meat_Skewer" ],

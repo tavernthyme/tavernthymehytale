@@ -14,8 +14,8 @@
         "Type": "Single",
         "Item": {
           "ItemId": "Thyme_Essence",
-          "QuantityMin": 5,
-          "QuantityMax": 5
+          "QuantityMin": 25,
+          "QuantityMax": 25
         }
       }
     ]

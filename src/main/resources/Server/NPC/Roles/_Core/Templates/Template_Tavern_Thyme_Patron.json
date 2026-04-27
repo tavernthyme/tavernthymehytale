@@ -357,7 +357,7 @@
               {
                 "Type": "Block",
                 "Blocks": "Tavern_Thyme_Tables",
-                "Range": 1
+                "Range": 1.5
               }
             ]
           },
@@ -418,6 +418,38 @@
       },
       "HeadMotion": {
         "Type": "Aim"
+      },
+      "Actions": [
+        {
+          "Type": "PlayAnimation",
+          "Slot": "Action",
+          "Animation": { "Compute": "SitAndEatAnim" }
+        },
+        {
+          "Type": "PlaySound",
+          "SoundEventId": "SFX_Consume_Bread",
+          "Once": true
+        },
+        {
+          "Type": "Sequence",
+          "Actions": [
+            {
+              "Type": "Timeout",
+              "Delay": [ 10, 10 ],
+              "Action": {
+                "Type": "State",
+                "State": "Checkout"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "$Comment": "//When we are eating but there is no table...",
+      "Sensor": {
+        "Type": "State",
+        "State": "Eatting"
       },
       "Actions": [
         {
@@ -570,13 +602,13 @@
   ],
   "NameTranslationKey": { "Compute": "NameTranslationKey" },
   "InteractionInstruction": {
-    "Sensor": {
-      "Type": "State",
-      "State": "Seated"
-    },
     "Instructions": [
       {
         "Continue": true,
+        "Sensor": {
+          "Type": "State",
+          "State": "Seated"
+        },
         "Actions": [
           {
             "Type": "LockOnInteractionTarget",
@@ -607,7 +639,8 @@
             "Continue": true,
             "InvertTreeModeResult": true,
             "Sensor": {
-              "Type": "Any"
+              "Type": "State",
+              "State": "Seated"
             },
             "Actions": [
               {
@@ -680,7 +713,7 @@
           {
             "Type": "SetInteractable",
             "Interactable": false,
-            "Hint": "ahhhh"
+            "Hint": ""
           }
         ]
       }

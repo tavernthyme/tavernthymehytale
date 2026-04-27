@@ -42,7 +42,7 @@
       "Consumable": true,
       "MaxDurability": 1,
       "DurabilityLossOnDeath": false,
-      "MaxStack": 1,
+      "MaxStack": 5,
       "BlockType": {
         "CustomModelTexture": [
           {
@@ -138,7 +138,7 @@
       "Consumable": true,
       "MaxDurability": 1,
       "DurabilityLossOnDeath": false,
-      "MaxStack": 1,
+      "MaxStack": 5,
       "BlockType": {
         "CustomModelTexture": [
           {
@@ -231,7 +231,7 @@
       "Consumable": true,
       "MaxDurability": 1,
       "DurabilityLossOnDeath": false,
-      "MaxStack": 1,
+      "MaxStack": 5,
       "BlockType": {
         "CustomModelTexture": [
           {
@@ -324,7 +324,7 @@
       "Consumable": true,
       "MaxDurability": 1,
       "DurabilityLossOnDeath": false,
-      "MaxStack": 1,
+      "MaxStack": 5,
       "BlockType": {
         "CustomModelTexture": [
           {

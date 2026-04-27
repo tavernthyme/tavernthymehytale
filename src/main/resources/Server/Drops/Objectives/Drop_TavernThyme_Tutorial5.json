@@ -6,16 +6,24 @@
         "Type": "Single",
         "Item": {
           "ItemId": "Thyme_Coins",
-          "QuantityMin": 25,
-          "QuantityMax": 25
+          "QuantityMin": 50,
+          "QuantityMax": 50
         }
       },
       {
         "Type": "Single",
         "Item": {
           "ItemId": "Thyme_Essence",
-          "QuantityMin": 25,
-          "QuantityMax": 25
+          "QuantityMin": 50,
+          "QuantityMax": 50
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Thyme_Information_Page",
+          "QuantityMax": 1,
+          "QuantityMin": 1
         }
       }
     ]

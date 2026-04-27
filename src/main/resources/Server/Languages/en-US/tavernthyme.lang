@@ -56,17 +56,17 @@ items.thyme_rosemary_stool.name = Rosemary Stool
 items.thyme_rosemary_table.desc = The product of dilligent woodworking, the Rosemary table doesn't just look nice, patrons know that they can depend on this table to support plates, tankards, and even themselves. Four patrons can comfortably array themselves around this table.
 items.thyme_rosemary_table.name = Rosemary Table
 
-items.thyme_scarecrow.desc = A guardian of fields. A menace to pests. There's something about this fellow, but you can't put your finger on it.
-items.thyme_scarecrow.name = Scarecrow?
+items.thyme_scarecrow.desc = A guardian of fields. A menace to pests. There's something about this fellow, but you can't put your finger on it. Maybe there is a book you could read?
+items.thyme_scarecrow.name = Mysterious Scarecrow
 
 items.thyme_small_tavern.desc = The materials, blueprint required for a pop-up stall. Where did this design come from?\n\nHas a 8 x 7 x 6 footprint.\n\nAlways faces North.
-items.thyme_small_tavern.name = Small Tavern
+items.thyme_small_tavern.name = Pop-Up Tavern
 
 items.thyme_medium_tavern.desc = The materials, blueprint required for a small tavern that can fit about 12 patrons comfortably. Where did this design come from?\n\nHas a 25 x 21 x 12 footprint.\n\nAlways faces North.
-items.thyme_medium_tavern.name = Medium Tavern
+items.thyme_medium_tavern.name = Cozy Tavern
 
-items.thyme_large_tavern.desc = The materials, blueprint required for a larger tavern that can fit about 20 patrons comfortably. Where did this design come from?\n\nHas a 27 x 27 x 18 footprint.\n\nAlways faces North.
-items.thyme_large_tavern.name = Large Tavern
+items.thyme_large_tavern.desc = The materials, blueprint required for a larger tavern that can fit about 24 patrons comfortably. Where did this design come from?\n\nHas a 27 x 27 x 18 footprint.\n\nAlways faces North.
+items.thyme_large_tavern.name = Bustling Tavern
 
 items.thyme_thyme_bar.desc = The acme of bar technology, this bar suffuses the tavern with fresh thyme scents. The centerpiece of the finest of establishments.
 items.thyme_thyme_bar.name = Thyme Bar
@@ -116,13 +116,13 @@ items.thyme_tankard_beer.desc = Your customers don't ask where you sourced this 
 items.thyme_tankard_beer.name = Tankard of Beer
 
 items.thyme_sign.desc = Interact with a placed sign to let patrons know you're open for business. Interact with it again to close up shop.
-items.thyme_sign.name = Tavern Sign
+items.thyme_sign.name = Basil Tavern Sign
 
 items.thyme_sign_2.desc = Interact with a placed sign to let wealthier patrons know you're open for business. Interact with it again to close up shop.
-items.thyme_sign_2.name = Tavern Sign
+items.thyme_sign_2.name = Rosemary Tavern Sign
 
 items.thyme_sign_3.desc = Interact with a placed sign to let VERY WEALTHY patrons know you're open for business. Interact with it again to close up shop.
-items.thyme_sign_3.name = Tavern Sign
+items.thyme_sign_3.name = Thyme Tavern Sign
 
 items.thyme_almanac.name = Thyme Almanac
 items.thyme_almanac.desc = It feels like its calling to something... or someone?
@@ -150,41 +150,57 @@ npcRoles.patron.name = Patron
 
 
 # === tutorial ===
-tutorial.accept = [ Accept Quest ]
+tutorial.accept = [ Accept ]
+tutorial.next = [ Next ]
 tutorial.leave = [ Leave ]
 tutorial.begin = [ Sounds good! Where do we start? ]
 tutorial.later = [ Maybe some other thyme. ]
 tutorial.thankyou = [ Thank You! ]
 
-tutorialspecial.page0.content0 = Special Page!
-
-tutorial0.page0.content0 = “For freeing me from the devilish prison, I, Tymothy Thyrelius tavern keeper extraordinaire offer my sincere thanks.”
-tutorial0.page0.content1 = Tymothy drinks in the surroundings gratefully. As his eyes find yours again he notices the Ledger in your hands. A complicated look flits across his face before he gives a wide smile. You swear the scent of thyme suffuses the air with every breath he takes.
+tutorial0.page0.content0 = “For freeing me from the devilish prison, I, Tymothy Thyrelius, tavern keeper extraordinaire, offer my sincere thanks.”
+tutorial0.page0.content1 = You swear the scent of thyme permeates the air with every breath he takes.
 tutorial0.page0.content2 = “Say friend, what say to starting a tavern here? It may seem a bit out of the way. But with my expertise and your gumption we shall soon be sailing into prosperity!”
 
-tutorial0.page1.content0 = “Excellent, before we worry about what we are offering the fine folk of Orbis we need at least three things. Fret not my friend, I, Tymothy Thyrelius, tavern-keeper extraordinaire, will teach you what is necessary.”
+tutorial0.page1.content0 = “Excellent! Fret not, my friend, I, Tymothy Thyrelius, tavern-keeper extraordinaire, will teach you everything you will need to know. First, we need a nice, open space for our establishment.”
+tutorial0.page1.content1 = Tymothy hands you a curious box. As you hold it, you feel it vibrate gently. While you contemplate what it could be, Tymothy has somehow pulled a table and a chair from his pack and laid them out in front of you.
+tutorial0.page1.content2 = “Once you have decided upon a location, simply open this box and watch the magic unfold!”
 
-tutorial0.page2.content0 = The merchant’s wide smile dims. The mask of confidence slips. You see in his eyes the encroaching darkness of despair creep forward for an instant. The mask snaps back into place, so quickly you question what you just saw.
-tutorial0.page2.content1 = The wide smile comes back in full force.
-tutorial0.page2.content2 = “No worries my friend. If you ever change your mind, I would be happy to induct you into the guild of tavern-keepers.”
-tutorial0.page2.content3 = Tymothy gives you a short bow before wandering off.
+tutorial0.page2.content0 = The merchant’s wide smile barely changes.
+tutorial0.page2.content1 = “I understand, this is a big decision, my friend. If you ever change your mind, I would be happy to induct you into the guild of tavern-keepers.”
+tutorial0.page2.content2 = Tymothy gives you a short bow before wandering off.
 
-tutorial1.page0.content0 = “Before anything else, we need a place for our precious patrons to partake in rest, relaxation. Given our humble beginnings, we may not need a grand building, though if you are ambitious I would never stop you from creating such a venue. Weary travelers would be quite happy to be served at a table under the stars, so long as the food and drink are good.”
-tutorial1.page0.content1 = Tymothy reaches into his pack and pulls out a dusty stool and a small table.
-tutorial1.page0.content2 = “When you are satisfied with how your tavern is shaped, simply place down this stool and table within the tavern. When that has been completed, return to me, Tymothy Thyrelius, tavern-keeper extraordinaire for our next steps.”
+tutorial1.page0.content0 = “Well done my friend! Here, an additional stool for a job well done. Should you ever desire to furnish your tavern even more, I offer a catalog of furniture you can purchase.”
+tutorial1.page0.content1 = Tymothy reaches into his pack and hands you a small pouch full of gleaming green crystals.
+tutorial1.page0.content2 = “This will be our competitive advantage my friend. The pure, crystallized essence of Thyme, we shall infuse these crystals into the food sold at the tavern.
+tutorial1.page0.content3 = “And here is a specially crafted stove from one of my, Tymothy Thyrelius, tavern-keeper extraordinaire’s, previous ventures. With this stove you will learn the power of thyme essence!”
 
-tutorial2.page0.content0 = “Our first step has been completed. Now we must complete our second goal. Once weary travelers have dealt with their tired feed, they will inevitably want to address other concerns. What rejuvenates the body and soul after a long day of travel? Certainly one’s own pillow, but more importantly for a tavern, victuals and refreshing drinks. Here is a specially crafted stove from one of my, Tymothy Thyrelius, tavern-keeper extraordinaire’s previous ventures, may it serve you well.”
-tutorial2.page0.content1 = “Use this stove and create a meal you would normally make. The only difference is that you should try infusing your food with the essence I’ve given you already.”
-tutorial2.page0.content2 = “Bring me five samples of food you may serve at this tavern.”
+tutorial2.page0.content0 = “We have food for the hungry, seats for the weary, all that is missing are drinks for the thirsty. You can leave the acquisition of these drinks to your friend, Tymothy Thyrelius, tavern-keeper extraordinaire!”
+tutorial2.page0.content1 = The merchant hauls a barrel that sloshes merrily over to you. As you ponder where this barrel has come from, he deposits a handful of sturdy tankards into your hands with a grin.
+tutorial2.page0.content2 = “Let us practice the fine art of pouring drinks.”
 
-tutorial2.page1.content0 = “This will do quite well. See how fragrant and most importantly, different this food is to normally sourced meals? This will be our competitive advantage! Here, more coin and essence, consider them an investment in our future ventures.”
+tutorial3.page0.content0 = “There is simple joy to be found in service. A meal, a drink and a kind word can make the world a much brighter place!”
+tutorial3.page0.content1 = “Oh, and if you ever find yourself in need of more fine drinks or tankards, I, Tymothy Thyrelius, tavern-keeper extraordinaire, will sell them to you for a generous price!”
+tutorial3.page0.content2 = Timothy smiles at you as he rubs his hands together.
 
-tutorial2.page2.content0 = “I am eager to see what you will create with the power of Thyme Essence. Please come back when you have made five thyme infused dishes.”
+tutorial3.page1.content0 = “While you were practicing the noble art of pouring drinks, I procured us a sign!”
+tutorial3.page1.content1 = “It is time for a test run my friend. ”
+tutorial3.page1.content2 = “Well, I say a test run but what I really mean is it is time to open for business. There are thirsts to quench, bellies that need filling and tired feet that need to relax!”
+
+tutorial4.page0.content0 = Tymothy smiles bright and wide.
+tutorial4.page0.content1 = “Well done, well done! Remember to keep your larders well stocked and your cellars full! Here is a little something to celebrate your successful outing.”
+tutorial4.page0.content2 = “You have learned everything you need to know in order to run a tavern.”
+tutorial4.page0.content3 = Tymothy hands you a small pouch. You hear the clinking of coins.
+
+tutorial4.page1.content0 = “If you ever find yourself lacking drinks, furniture or thyme essence, come speak to me. You will find my prices very reasonable.”
+tutorial4.page1.content1 = The merchant bows.
+tutorial4.page1.content2 = “Congratulations on your grand opening! I hope your ventures are as successful as my own!”
+
 
 # === UI ===
 customUI.prefabBuilder.title = Tavern Builder
-customUI.prefabBuilder.bodytext = The box Tymothy gave you bustles with a strong energy you can't really explain...\nWhy not place it down and see what is inside?\nIt seems to always wants to face NORTH. 
+customUI.prefabBuilder.bodytext = The box Tymothy gave you bustles with a strong energy you can't really explain...\nWhy not place it down and see what is inside?\nIt seems to always want to face NORTH. 
 customUI.prefabBuilder.warning = [ You cannot undo opening the box ]
+customUI.prefabBuilder.warning2 = [ This will not override existing blocks in the area ]
 
 customUI.prefabSmall.title = Pop-Up Tavern
 customUI.prefabSmall.details = Reserve a 8 x 7 x 6 area!
@@ -192,3 +208,15 @@ customUI.prefabMedium.title = Cozy Tavern
 customUI.prefabMedium.details = Reserve a 25 x 21 x 12 area!
 customUI.prefabLarge.title = Bustling Tavern
 customUI.prefabLarge.details = Reserve a 27 x 27 x 18 area!
+
+customUI.helpfulinfo.title = Tavern Tips & Tricks
+customUI.helpfulinfo.title1 = Patrons Causing You Trouble?
+customUI.helpfulinfo.body1 = Patrons can be... odd at times. Anyone causing you trouble? Acting a little wierd? Just give them a little *tap* on the shoulder and straighten them out.
+customUI.helpfulinfo.title2 = Open For Business!
+customUI.helpfulinfo.body2 = The Tavern will automatically close after some time, but you can manually close it at anytime by interacting with the Tavern sign.
+customUI.helpfulinfo.title3 = They Won't Wait Forever!
+customUI.helpfulinfo.body3 = If Patrons can't find a seat they like, they will only wait so long before leaving. At the same time, if you don't serve them in a timely manner, they will also leave the Tavern.
+customUI.helpfulinfo.title4 = Making More Money
+customUI.helpfulinfo.body4 = Wealthier patrons will come if your Tavern is up to snuff. Purchase higher quality tables, chairs and opening signs will have higher tier patrons visit. Be mindful that they can be less patient than others.
+customUI.helpfulinfo.title5 = Merchant In the Way?
+customUI.helpfulinfo.body5 = Thymothy can be moved by placing his Scarecrow and re-summoning him with the Tavern Almanac!

@@ -4,9 +4,11 @@
   "Modify": {
     "Appearance": "Caseroos_Patron",
     "AttractiveItemSetParticles": "Want_Food_ShroomSalad",
-    "AttractiveItemSet": [ "Food_Salad_Mushroom" ],
+    "AttractiveItemSet": [
+      "TT_Food_Salad_Mushroom"
+    ],
     "orderSFX": "SFX_Patron_Female1_Order",
     "angerSFX": "SFX_Rat_Death"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

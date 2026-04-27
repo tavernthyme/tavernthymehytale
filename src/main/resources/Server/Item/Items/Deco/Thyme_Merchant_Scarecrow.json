@@ -9,7 +9,7 @@
     "Blocks.Deco"
   ],
   "Recipe": {
-    "TimeSeconds": 1,
+    "TimeSeconds": 3,
     "Input": [
       {
         "ResourceTypeId": "Wood_All",
@@ -33,7 +33,7 @@
         "Type": "Crafting",
         "Id": "Farmingbench",
         "Categories": [
-          "Decorative"
+          "Farming"
         ]
       }
     ]
@@ -55,6 +55,16 @@
     "Gathering": {
       "Breaking": {
         "GatherType": "Woods"
+      },
+      "Harvest": {
+        "DropList": {
+          "Container": {
+            "Type": "Single",
+            "Item": {
+              "ItemId": "Thyme_Merchant_Scarecrow"
+            }
+          }
+        }
       }
     },
     "BlockParticleSetId": "Wood",
@@ -81,5 +91,6 @@
   "Scale": 0.6,
   "ItemSoundSetId": "ISS_Blocks_Wood",
   "Quality": "Thyme",
-  "MaxStack": 1
+  "MaxStack": 1,
+  "Set": "TT_Merchant_Spawn"
 }

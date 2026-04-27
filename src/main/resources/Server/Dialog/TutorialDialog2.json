@@ -4,7 +4,7 @@
     {
       "Content": [
         "Label { Text: %tavernthyme.tutorial2.page0.content0; Style: (Wrap: true); Padding: (Bottom: 20); }",
-        "Label { Text: %tavernthyme.tutorial2.page0.content1; Style: (Wrap: true); Padding: (Bottom: 20); }",
+        "Label { Text: %tavernthyme.tutorial2.page0.content1; Style: (Wrap: true, RenderItalics: true); Padding: (Bottom: 20); }",
         "Label { Text: %tavernthyme.tutorial2.page0.content2; Style: (Wrap: true); Padding: (Bottom: 20); }"
       ],
       "Elements": [

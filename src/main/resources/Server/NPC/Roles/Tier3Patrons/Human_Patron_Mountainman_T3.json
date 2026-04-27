@@ -3,11 +3,16 @@
   "Reference": "Template_Tavern_Thyme_Patron",
   "Modify": {
     "Appearance": "MountainMain_Patron",
-    "DropList": "Drop_Patron_High",
-    "patienceTimeRange": [ 30, 45 ],
+    "DropList": "Drop_Patron_High_Tankard",
+    "patienceTimeRange": [
+      45,
+      55
+    ],
     "AttractiveItemSetParticles": "Want_Food_Beer",
-    "AttractiveItemSet": [ "*Deco_Tavern_Thyme_Tankard_State_Filled_Beer" ],
+    "AttractiveItemSet": [
+      "*Deco_Tavern_Thyme_Tankard_State_Filled_Beer"
+    ],
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T3"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

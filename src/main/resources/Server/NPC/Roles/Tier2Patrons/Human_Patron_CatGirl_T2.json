@@ -3,11 +3,16 @@
   "Reference": "Template_Tavern_Thyme_Patron",
   "Modify": {
     "Appearance": "CatGirl_Patron",
-    "DropList": "Drop_Patron",
-    "patienceTimeRange": [ 45, 60 ],
+    "DropList": "Drop_Patron_Tankard",
+    "patienceTimeRange": [
+      50,
+      65
+    ],
     "AttractiveItemSetParticles": "Want_Food_Water",
-    "AttractiveItemSet": [ "*Deco_Tavern_Thyme_Tankard_State_Filled_Water" ],
+    "AttractiveItemSet": [
+      "*Deco_Tavern_Thyme_Tankard_State_Filled_Water"
+    ],
     "desiredSeatingBlocks": "Tavern_Thyme_Seats_T2"
   },
-  "Parameters": { }
+  "Parameters": {}
 }

@@ -38,15 +38,13 @@
             "Interactions": [
               {
                 "Type": "Simple",
-                "Effects": {
-                  "LocalSoundEventId": "SFX_Prefab_Building"
-                },
                 "CancelOnItemChange": true
               },
               {
                 "Type": "Charging",
                 "Effects": {
                   "ClearAnimationOnFinish": true,
+                  "LocalSoundEventId": "SFX_Prefab_Building",
                   "ClearSoundEventOnFinish": true,
                   "FirstPersonParticles": [
                     {

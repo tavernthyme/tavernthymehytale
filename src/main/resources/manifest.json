@@ -1,16 +1,16 @@
 {
     "Group": "BnB Studios",
     "Name": "Tavern Thyme",
-    "Version": "0.1.0",
-    "Description": "Run your own Tavern!",
+    "Version": "1.0.0",
+    "Description": "Create, run, and expand your own Tavern to serve the patrons of Orbis!",
     "Authors": [
         {
             "Name": "BnB Studios",
             "Email": "tavernthyme@gmail.com",
-            "Url": "https://github.com/tavernthyme/"
+            "Url": "https://www.curseforge.com/members/bnbstudios/projects"
         }
     ],
-    "Website": "https://github.com/tavernthyme/",
+    "Website": "https://www.curseforge.com/members/bnbstudios/projects",
     "DisabledByDefault": false,
     "IncludesAssetPack": true,
     "Dependencies": {},
